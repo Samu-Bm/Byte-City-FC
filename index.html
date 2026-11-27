@@ -30,59 +30,115 @@
 
     <main>
 
-        <section id="seccionPrincipal">
-            <img src="img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
-            <h1 id="tituloPrincipal">BYTE CITY FC</h1>
-            <p id="subtituloLema">PLAY - CODE - WIN</p>
-            <a id="botonVerPartidos" href="pages/partidos.html">Ver Partidos ⭢</a>
-            <a id="botonConoceAlEquipo" href="pages/equipo.html">Conoce al Equipo</a>
+        <section id="seccionPrincipal" aria-labelledby="tituloPrincipal">
+            <div class="hero-contenido">
+                <p class="hero-kicker">Fútbol con código en las venas</p>
+                <h1 id="tituloPrincipal"><span class="titulo-byte">BYTE</span> <span class="titulo-city">CITY</span><br>FC</h1>
+                <p id="subtituloLema">PLAY - CODE - WIN</p>
+                <div class="hero-acciones">
+                    <a id="botonVerPartidos" href="pages/partidos.html">Ver partidos <span aria-hidden="true">→</span></a>
+                    <a id="botonConoceAlEquipo" href="pages/equipo.html">Conoce al equipo</a>
+                </div>
+            </div>
+            <img class="hero-escudo" src="img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
         </section>
 
         <section id="seccionProximoPartido">
             <h2>Próximo partido</h2>
-            <article>
-                <p>Liga Digital · Jornada 8</p>
-                <div>
-                    <img src="img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
-                    <h3>Byte City FC</h3>
-                </div>
-                <p>VS</p>
-                <p><time datetime="21:00">21:00</time></p>
-                <div>
-                    <img src="img/codeunitedfc/Escudo CODE UNITED FC con temática tecnológica.png" alt="Escudo de Code United FC">
-                    <h3>Code United FC</h3>
-                </div>
-            </article>
+            <table>
+                <caption>Liga Digital · Jornada 8</caption>
+                <tbody>
+                    <tr>
+                        <td class="partido-equipo">
+                            <img src="img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
+                            <strong>Byte City FC</strong>
+                        </td>
+                        <td class="partido-resultado">
+                            <span>VS</span>
+                            <time datetime="21:00">21:00</time>
+                        </td>
+                        <td class="partido-equipo">
+                            <img src="img/codeunitedfc/Escudo CODE UNITED FC con temática tecnológica.png" alt="Escudo de Code United FC">
+                            <strong>Code United FC</strong>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
 
         <section id="seccionQuienesSomos">
-            <h2>Quiénes somos</h2>
+            <div class="quienes-superior">
+                <article id="historia">
+                    <h2>QUIÉNES SOMOS</h2>
+                    <p>Byte City es un proyecto de fútbol nacido en las aulas del ciclo de Desarrollo de Aplicaciones Web (DAW). Lo fundó un grupo de compañeros que decidieron llevar su pasión por el fútbol a un terreno de juego propio.</p>
+                    <p>En su primera temporada, el equipo se proclamó campeón de su categoría y sigue creciendo con el apoyo de una afición unida.</p>
+                    <div class="quienes-acciones">
+                        <a href="pages/club.html">Leer la historia <span aria-hidden="true">→</span></a>
+                        <a href="pages/partidos.html">Ver partidos</a>
+                    </div>
+                </article>
 
-            <article id="historia">
-                <h3>Nuestra historia</h3>
-                <p>Byte City es un proyecto de fútbol nacido en las aulas del ciclo de Desarrollo de Aplicaciones Web (DAW). Lo fundó un grupo de compañeros que decidieron llevar su pasión por el fútbol a un terreno de juego propio. Lo que empezó como una idea compartida durante el curso se convirtió en un club con identidad, escudo y afición. En su primera temporada, el equipo se proclamó campeón de su categoría y sigue creciendo.</p>
-                <p>El nombre Byte City FC hace referencia a la unión entre el mundo digital y el fútbol, simbolizando la innovación, la creatividad y el trabajo en equipo. Representa un club moderno que combina la tecnología con la pasión por el deporte, destacando por su espíritu competitivo, su unión y su afán de superación.</p>
-            </article>
+                <article id="estadio">
+                    <div class="estadio-mapa">
+                        <div class="mapa-calles"></div>
+                        <span class="mapa-pin" aria-hidden="true"></span>
+                        <address>
+                            Calle del Algoritmo, 12<br>
+                            01100 Ciudad Byte
+                        </address>
+                    </div>
+                </article>
+            </div>
 
-            <article id="estadio">
-                <h3>Nuestro estadio</h3>
-                <p>Jugamos como locales en el Estadio Bit Arena, en Ciudad Byte. Compartimos instalaciones con el histórico CD Compilador, fundado en 1968.</p>
-
-                <aside>
-                    <h4>Ubicación</h4>
-                    <address>
-                        Calle del Algoritmo, 12<br>
-                        01100 Ciudad Byte
-                    </address>
-                </aside>
-            </article>
+            <div class="quienes-datos">
+                <article>
+                    <p class="dato-nombre">Campo</p>
+                    <h3>ESTADIO BIT ARENA</h3>
+                    <p>Calle del Algoritmo, 12 · Ciudad Byte</p>
+                </article>
+                <article>
+                    <p class="dato-nombre">Entrenador</p>
+                    <h3>BYTE CITY</h3>
+                    <p>Equipo formado y entrenado desde el proyecto inicial.</p>
+                </article>
+                <article>
+                    <p class="dato-nombre">Entrada</p>
+                    <h3>GRATIS, A TODOS LOS PARTIDOS</h3>
+                    <p>Disfruta de los partidos locales con nuestra afición.</p>
+                </article>
+            </div>
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Byte City FC · Club ficticio creado con fines educativos</p>
-        <p><a href="pages/legal.html">Aviso legal</a> · <a href="pages/contacto.html">Contacto</a></p>
+    <footer id="piePagina">
+        <div class="pie-contenido">
+            <div class="pie-identidad">
+                <a href="index.html" class="pie-marca">
+                    <img src="img/escudo/Escudo-Sin-Fondo.png" alt="">
+                    <span>BYTE CITY FC</span>
+                </a>
+                <p>Fútbol con código en las venas.</p>
+                <p>Ciudad Byte · Temporada 2026/2027</p>
+            </div>
+
+            <nav class="pie-navegacion" aria-label="Navegación del pie">
+                <h2>Secciones</h2>
+                <a href="index.html">Inicio</a>
+                <a href="pages/club.html">Club</a>
+                <a href="pages/equipo.html">Equipo</a>
+                <a href="pages/partidos.html">Partidos</a>
+                <a href="pages/actualidad.html">Actualidad</a>
+            </nav>
+        </div>
+
+        <div class="pie-final">
+            <p>&copy; 2026 Byte City FC · Proyecto educativo</p>
+            <p>
+                <a href="pages/legal.html">Aviso legal</a>
+                <a href="pages/contacto.html">Contacto</a>
+            </p>
+        </div>
     </footer>
 
 </body>

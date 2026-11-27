@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=DM+Serif+Display&display=swap");
 
 html {
-    font-family: var(--fuente-texto);
+    font-family: "Manrope", "Trebuchet MS", sans-serif;
 }
 
 body {
@@ -12,74 +12,61 @@ body {
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
-}
-
-:root {
-    --navbar-fondo: #080F0E;
-    --navbar-lima: #B6FF00;
-    --navbar-blanco: #F5F7F5;
-    --fuente-texto: "Manrope", "Trebuchet MS", sans-serif;
-    --fuente-titulos: "DM Serif Display", Georgia, serif;
+    color: #F5F7F5;
 }
 
 #menuNavegacion {
-    position: relative;
-    z-index: 100;
+    position: sticky;
+    top: 0;
     width: 100%;
-    color: var(--navbar-blanco);
+    color: #F5F7F5;
 }
 
 .navbar-anuncio {
-    min-height: 30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0 16px;
+    height: 30px;
+    padding-top: 8px;
     box-sizing: border-box;
-    background: var(--navbar-lima);
-    color: var(--navbar-fondo);
+    text-align: center;
+    background-color: #B6FF00;
+    color: #080F0E;
     font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
 }
 
 .navbar-principal {
-    min-height: 86px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 clamp(18px, 3vw, 48px);
-    box-sizing: border-box;
-    background: rgba(8, 15, 14, 0.97);
+    height: 86px;
+    padding: 0 40px;
+    background-color: #080F0E;
 }
 
 .navbar-izquierda {
-    display: flex;
-    align-items: center;
-    gap: clamp(18px, 2vw, 36px);
+    float: left;
 }
 
-.navbar-lista,
-.navbar-utilidades {
-    display: flex;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-    list-style: none;
+.navbar-escudo {
+    float: left;
+    margin-top: 9px;
+}
+
+.navbar-escudo img {
+    width: 68px;
+    height: 68px;
 }
 
 .navbar-lista {
-    gap: clamp(12px, 2vw, 30px);
+    float: left;
+    margin: 34px 0 0 35px;
+    padding: 0;
 }
 
-.navbar-utilidades {
-    gap: clamp(10px, 1.5vw, 24px);
+.navbar-lista li {
+    display: inline;
+    margin-right: 24px;
 }
 
 .navbar-lista a,
-.navbar-utilidades a {
-    color: var(--navbar-lima);
+.navbar-socio {
+    color: #B6FF00;
     text-decoration: none;
     text-transform: uppercase;
     font-size: 12px;
@@ -87,102 +74,607 @@ body {
 }
 
 .navbar-lista a:hover,
-.navbar-lista a[aria-current="page"],
-.navbar-utilidades a:hover {
-    color: var(--navbar-blanco);
-}
-
-.navbar-escudo {
-    width: 68px;
-    height: 68px;
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-}
-
-.navbar-escudo img {
-    width: 58px;
-    height: 58px;
-    object-fit: contain;
+.navbar-lista a[aria-current="page"] {
+    color: #F5F7F5;
 }
 
 .navbar-socio {
-    border: 1px solid var(--navbar-lima);
+    float: right;
+    margin-top: 27px;
     padding: 9px 12px;
-    margin-left: 24px;
-    flex-shrink: 0;
-}
-
-.navbar-icono {
-    color: var(--navbar-lima);
-    text-decoration: none;
-    font-size: 19px;
+    border: 1px solid #B6FF00;
 }
 
 @media (max-width: 900px) {
     .navbar-principal {
-        min-height: 76px;
+        height: 76px;
         padding: 0 12px;
     }
 
-    .navbar-izquierda {
-        min-width: 0;
-        gap: 12px;
+    .navbar-escudo {
+        margin-top: 6px;
     }
 
-    .navbar-escudo {
+    .navbar-escudo img {
         width: 64px;
-        flex-shrink: 0;
+        height: 64px;
     }
 
     .navbar-lista {
-        gap: 14px;
-        overflow-x: auto;
-        white-space: nowrap;
-        scrollbar-width: none;
+        margin: 30px 0 0 15px;
     }
 
     .navbar-lista li {
-        flex-shrink: 0;
+        margin-right: 14px;
     }
 
     .navbar-socio {
-        margin-left: 12px;
+        margin-top: 23px;
+    }
+
+    #seccionPrincipal {
+        height: 580px;
+        padding: 350px 24px 40px;
+        background:
+            linear-gradient(180deg, rgba(8, 15, 14, 0.12), rgba(8, 15, 14, 0.52), #080F0E),
+            url("img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right top;
+        background-size: cover;
+    }
+
+    .hero-contenido {
+        width: 100%;
+    }
+
+    #tituloPrincipal {
+        font-size: 70px;
+    }
+
+    .hero-escudo {
+        top: 24px;
+        right: 24px;
+        width: 140px;
+        height: 140px;
     }
 }
 
 @media (max-width: 520px) {
     .navbar-anuncio {
-        min-height: 26px;
+        height: 26px;
         font-size: 9px;
     }
 
     .navbar-lista li:nth-child(n+5) {
         display: none;
     }
+
+    #seccionPrincipal {
+        height: 520px;
+        padding: 320px 18px 30px;
+    }
+
+    #tituloPrincipal {
+        font-size: 58px;
+    }
+
+    #subtituloLema {
+        margin: 20px 0;
+        font-size: 13px;
+    }
+
+    .hero-acciones a {
+        display: block;
+        width: 280px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .hero-escudo {
+        top: 18px;
+        right: 18px;
+        width: 90px;
+        height: 90px;
+    }
 }
 
-button,
-input,
-select,
-textarea {
-    font: inherit;
+#seccionPrincipal {
+    position: relative;
+    height: 650px;
+    box-sizing: border-box;
+    padding: 180px 100px;
+    background:
+        linear-gradient(90deg, #080F0E 0%, rgba(8, 15, 14, 0.94) 34%, rgba(8, 15, 14, 0.36) 68%, rgba(8, 15, 14, 0.18) 100%),
+        url("img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right 28% no-repeat;
+    background-size:cover;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-    font-family: var(--fuente-titulos);
-    letter-spacing: 0;
+.hero-contenido {
+    width: 600px;
 }
 
-.navbar-anuncio,
-.navbar-lista,
-.navbar-utilidades,
-.navbar-socio,
-.navbar-icono {
-    font-family: var(--fuente-texto);
+.hero-kicker {
+    margin: 0 0 16px;
+    color: #B6FF00;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+#tituloPrincipal {
+    margin: 0;
+    color: #F5F7F5;
+    font-family: "Manrope", "Trebuchet MS", sans-serif;
+    font-size: 110px;
+    line-height: 0.78;
+    text-transform: uppercase;
+}
+
+#tituloPrincipal .titulo-byte {
+    color: #F5F7F5;
+    font-family: "Manrope", "Trebuchet MS", sans-serif;
+}
+
+#tituloPrincipal .titulo-city {
+    color: #B6FF00;
+    font-family: "DM Serif Display", Georgia, serif;
+}
+
+#subtituloLema {
+    margin: 28px 0 30px;
+    color: #F5F7F5;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.hero-acciones a {
+    display: inline-block;
+    min-height: 48px;
+    margin-right: 12px;
+    padding: 14px 20px 0;
+    box-sizing: border-box;
+    border: 1px solid #B6FF00;
+    color: #F5F7F5;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.hero-acciones a:first-child {
+    background-color: #B6FF00;
+    color: #080F0E;
+}
+
+.hero-acciones a:hover {
+    background-color: #F5F7F5;
+    border-color: #F5F7F5;
+    color: #080F0E;
+}
+
+.hero-escudo {
+    position: absolute;
+    right: 100px;
+    top: 175px;
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+#seccionProximoPartido {
+    width: 90%;
+    margin: 70px auto;
+    padding: 24px;
+    box-sizing: border-box;
+    background-color: #080F0E ;
+    border: 2px solid #B6FF00;
+    border-radius: 20px;
+}
+
+#seccionProximoPartido h2 {
+    margin: 0 0 16px;
+    color: #F5F7F5;
+    font-size: 32px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#seccionProximoPartido table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 3px solid #252B2A;
+    background-color: #080F0E;
+}
+
+#seccionProximoPartido caption {
+    padding: 12px;
+    background-color: #B6FF00;
+    color: #080F0E;
+    font-size: 12px;
+    border: 3px solid #B6FF00;
+    font-weight: 800;
+    border-radius: 20px 20px 0 0;
+    text-transform: uppercase;
+}
+
+#seccionProximoPartido td {
+    height: 120px;
+    padding: 16px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.partido-equipo {
+    width: 40%;
+}
+
+.partido-equipo img {
+    width: 70px;
+    height: 70px;
+    display: block;
+    margin: 0 auto 8px;
+    object-fit: contain;
+}
+
+.partido-equipo strong {
+    color: #F5F7F5;
+    font-size: 15px;
+}
+
+.partido-resultado {
+    width: 20%;
+    border-right: 1px solid #252B2A;
+    border-left: 1px solid #252B2A;
+}
+
+.partido-resultado span {
+    display: block;
+    color: #B6FF00;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.partido-resultado time {
+    display: block;
+    margin-top: 8px;
+    color: #F5F7F5;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+@media (max-width: 520px) {
+    #seccionProximoPartido {
+        width: calc(100% - 36px);
+        margin: 40px auto;
+        padding: 14px;
+    }
+
+    #seccionProximoPartido td {
+        height: 100px;
+        padding: 8px 4px;
+    }
+
+    .partido-equipo img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .partido-equipo strong {
+        display: block;
+        font-size: 12px;
+    }
+
+    .partido-resultado time {
+        font-size: 18px;
+    }
+}
+
+#seccionQuienesSomos {
+    width: 90%;
+    margin: 80px auto;
+    box-sizing: border-box;
+    background-color: #080F0E;
+}
+
+.quienes-superior {
+    min-height: 360px;
+}
+
+#historia {
+    float: left;
+    width: 48%;
+    padding: 20px 50px 20px 0;
+    box-sizing: border-box;
+}
+
+#historia h2 {
+    margin: 0 0 26px;
+    color: #F5F7F5;
+    font-family: "Manrope", "Trebuchet MS", sans-serif;
+    font-size: 42px;
+}
+
+#historia p {
+    max-width: 620px;
+    margin: 0 0 14px;
+    color: #A9B0AE;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.quienes-acciones {
+    margin-top: 24px;
+}
+
+.quienes-acciones a {
+    display: inline-block;
+    margin-right: 12px;
+    padding: 13px 18px;
+    border: 1px solid #B6FF00;
+    color: #F5F7F5;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.quienes-acciones a:first-child {
+    background-color: #080F0E;
+}
+
+.quienes-acciones a:last-child {
+    border-color: #252B2A;
+}
+
+#estadio {
+    float: right;
+    width: 48%;
+    box-sizing: border-box;
+}
+
+.estadio-mapa {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    background:
+        linear-gradient(rgba(8, 15, 14, 0.25), rgba(8, 15, 14, 0.25)),
+        #252B2A;
+}
+
+.mapa-calles {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(35deg, transparent 46%, #626967 47%, #626967 49%, transparent 50%),
+        linear-gradient(145deg, transparent 38%, #626967 39%, #626967 41%, transparent 42%),
+        linear-gradient(90deg, transparent 74%, #626967 75%, #626967 77%, transparent 78%);
+}
+
+.mapa-pin {
+    position: absolute;
+    left: 58%;
+    top: 42%;
+    width: 18px;
+    height: 18px;
+    border: 4px solid #F5F7F5;
+    border-radius: 50%;
+}
+
+.estadio-mapa address {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    padding: 8px;
+    background-color: #080F0E;
+    color: #F5F7F5;
+    font-size: 11px;
+    font-style: normal;
+}
+
+.quienes-datos {
+    padding-top: 35px;
+    border-top: 1px solid #252B2A;
+}
+
+.quienes-datos::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.quienes-datos article {
+    float: left;
+    width: 31.3%;
+    min-height: 190px;
+    margin-right: 3%;
+    padding: 28px;
+    box-sizing: border-box;
+    background-color: #252B2A;
+}
+
+.quienes-datos article:last-child {
+    margin-right: 0;
+}
+
+.quienes-datos .dato-nombre {
+    margin: 0 0 16px;
+    color: #7E8986;
+    font-size: 12px;
+}
+
+.quienes-datos h3 {
+    margin: 0 0 16px;
+    color: #F5F7F5;
+    font-family: "Manrope", "Trebuchet MS", sans-serif;
+    font-size: 24px;
+}
+
+.quienes-datos article p:last-child {
+    margin: 0;
+    color: #A9B0AE;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#piePagina {
+    margin-top: 80px;
+    background-color: #080F0E;
+    border-top: 1px solid #252B2A;
+    color: #F5F7F5;
+}
+
+.pie-contenido {
+    width: 90%;
+    margin: 0 auto;
+    padding: 50px 0 40px;
+}
+
+.pie-contenido::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.pie-identidad,
+.pie-navegacion {
+    float: left;
+    box-sizing: border-box;
+}
+
+.pie-identidad {
+    width: 55%;
+    padding-right: 40px;
+}
+
+.pie-navegacion {
+    width: 45%;
+}
+
+
+.pie-marca {
+    display: block;
+    margin-bottom: 18px;
+    color: #F5F7F5;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.pie-marca img {
+    width: 38px;
+    height: 38px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.pie-identidad p {
+    color: #A9B0AE;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.pie-navegacion::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.pie-navegacion h2 {
+    margin: 0 0 18px;
+    color: #F5F7F5;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.pie-navegacion a {
+    float: left;
+    display: block;
+    width: 50%;
+    margin-bottom: 10px;
+    color: #A9B0AE;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.pie-navegacion a:hover,
+.pie-final a:hover {
+    color: #B6FF00;
+}
+
+
+.pie-final {
+    min-height: 70px;
+    padding: 20px 5%;
+    box-sizing: border-box;
+    border-top: 1px solid #252B2A;
+}
+
+.pie-final p {
+    float: left;
+    margin: 8px 0;
+    color: #A9B0AE;
+    font-size: 12px;
+}
+
+.pie-final p:last-child {
+    float: right;
+}
+
+.pie-final p:last-child a {
+    margin-left: 18px;
+    color: #A9B0AE;
+    text-decoration: none;
+}
+
+@media (max-width: 520px) {
+    #piePagina {
+        margin-top: 50px;
+    }
+
+    .pie-contenido {
+        width: calc(100% - 36px);
+    }
+
+    .pie-identidad,
+    .pie-navegacion {
+        float: none;
+        width: 100%;
+        margin-bottom: 30px;
+        padding-right: 0;
+    }
+
+    .pie-navegacion a {
+        float: none;
+        width: 100%;
+    }
+
+    .pie-final p,
+    .pie-final p:last-child {
+        float: none;
+    }
+
+    .pie-final p:last-child a {
+        margin: 0 18px 0 0;
+    }
+}
+
+@media (max-width: 520px) {
+    #seccionQuienesSomos {
+        width: calc(100% - 36px);
+        margin: 50px auto;
+        padding: 30px 18px;
+    }
+
+    #seccionQuienesSomos h2 {
+        font-size: 30px;
+    }
+
+    #historia,
+    #estadio {
+        float: none;
+        width: 100%;
+    }
+
+    #historia {
+        margin-bottom: 30px;
+        padding-right: 0;
+    }
 }

@@ -10,22 +10,19 @@
 <body>
 
     <header id="menuNavegacion">
-        <div class="navbar-anuncio">PLAY - CODE - WIN</div>
-        <div class="navbar-principal">
-            <div class="navbar-izquierda">
-                <a class="navbar-escudo" href="index.html" aria-label="Ir al inicio">
-                    <img src="img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
-                </a>
-                <ul class="navbar-lista">
-                    <li><a href="pages/club.html">Club</a></li>
-                    <li><a href="pages/equipo.html">Equipo</a></li>
-                    <li><a href="pages/partidos.html">Partidos</a></li>
-                    <li><a href="pages/nuestra-piel.html">Nuestra piel</a></li>
-                    <li><a href="pages/actualidad.html">Actualidad</a></li>
-                </ul>
-            </div>
-            <a href="pages/hazte-socio.html" class="navbar-socio">Hazte socio</a>
-        </div>
+        <nav class="navbar-principal" aria-label="Menú principal">
+            <a class="navbar-escudo" href="index.html" aria-label="Ir al inicio">
+                <img src="img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
+            </a>
+            <ul class="navbar-lista">
+                <li><a href="pages/club.html">Club</a></li>
+                <li><a href="pages/equipo.html">Equipo</a></li>
+                <li><a href="pages/partidos.html">Partidos</a></li>
+                <li><a href="pages/nuestra-piel.html">Nuestra piel</a></li>
+                <li><a href="pages/actualidad.html">Actualidad</a></li>
+                <li class="navbar-enlace-socio"><a href="pages/hazte-socio.html" class="navbar-socio">Hazte socio</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
@@ -36,7 +33,7 @@
                 <h1 id="tituloPrincipal"><span class="titulo-byte">BYTE</span> <span class="titulo-city">CITY</span><br>FC</h1>
                 <p id="subtituloLema">PLAY - CODE - WIN</p>
                 <div class="hero-acciones">
-                    <a id="botonVerPartidos" href="pages/partidos.html">Ver partidos <span aria-hidden="true">→</span></a>
+                    <a id="botonVerPartidos" href="pages/partidos.html">Ver partidos</a>
                     <a id="botonConoceAlEquipo" href="pages/equipo.html">Conoce al equipo</a>
                 </div>
             </div>
@@ -45,25 +42,34 @@
 
         <section id="seccionProximoPartido">
             <h2>Próximo partido</h2>
-            <table>
-                <caption>Liga Digital · Jornada 8</caption>
-                <tbody>
-                    <tr>
-                        <td class="partido-equipo">
-                            <img src="img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
-                            <strong>Byte City FC</strong>
-                        </td>
-                        <td class="partido-resultado">
-                            <span>VS</span>
-                            <time datetime="21:00">21:00</time>
-                        </td>
-                        <td class="partido-equipo">
-                            <img src="img/codeunitedfc/Escudo CODE UNITED FC con temática tecnológica.png" alt="Escudo de Code United FC">
-                            <strong>Code United FC</strong>
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="entrada-partido">
+                <div class="entrada-encuentro">
+                    <table>
+                        <caption><span>Liga Digital · Jornada 8</span></caption>
+                        <tbody>
+                            <tr>
+                                <td class="partido-equipo">
+                                    <img src="img/escudo/Escudo-Sin-Fondo.png" alt="">
+                                    <strong>Byte City FC</strong>
+                                </td>
+                                <td class="partido-resultado">
+                                    <span>VS</span>
+                                    <time datetime="21:00">21:00</time>
+                                </td>
+                                <td class="partido-equipo">
+                                    <img src="img/codeunitedfc/Escudo CODE UNITED FC con temática tecnológica.png" alt="">
+                                    <strong>Code United FC</strong>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="entrada-datos">
+                    <p class="entrada-acceso">Entrada gratuita</p>
+                    <p>Estadio Bit Arena</p>
+                    <a href="pages/partidos.html#proximos-partidos">Ver calendario</a>
+                </div>
+            </div>
         </section>
 
         <section id="seccionQuienesSomos">
@@ -73,15 +79,14 @@
                     <p>Byte City es un proyecto de fútbol nacido en las aulas del ciclo de Desarrollo de Aplicaciones Web (DAW). Lo fundó un grupo de compañeros que decidieron llevar su pasión por el fútbol a un terreno de juego propio.</p>
                     <p>En su primera temporada, el equipo se proclamó campeón de su categoría y sigue creciendo con el apoyo de una afición unida.</p>
                     <div class="quienes-acciones">
-                        <a href="pages/club.html">Leer la historia <span aria-hidden="true">→</span></a>
+                        <a href="pages/club.html">Leer la historia</a>
                         <a href="pages/partidos.html">Ver partidos</a>
                     </div>
                 </article>
 
                 <article id="estadio">
                     <div class="estadio-mapa">
-                        <div class="mapa-calles"></div>
-                        <span class="mapa-pin" aria-hidden="true"></span>
+                        <img src="img/estadio/mapa-bit-arena.png" alt="Mapa ficticio de Ciudad Byte con el Estadio Bit Arena señalado">
                         <address>
                             Calle del Algoritmo, 12<br>
                             01100 Ciudad Byte
@@ -92,20 +97,49 @@
 
             <div class="quienes-datos">
                 <article>
-                    <p class="dato-nombre">Campo</p>
+                    <p class="dato-nombre">Estadio</p>
                     <h3>ESTADIO BIT ARENA</h3>
-                    <p>Calle del Algoritmo, 12 · Ciudad Byte</p>
+                    <p>La casa del Byte City FC. Calle del Algoritmo, 12 · 01100 Ciudad Byte.</p>
                 </article>
                 <article>
-                    <p class="dato-nombre">Entrenador</p>
-                    <h3>BYTE CITY</h3>
-                    <p>Equipo formado y entrenado desde el proyecto inicial.</p>
+                    <p class="dato-nombre">Equipo</p>
+                    <h3>CUERPO TÉCNICO</h3>
+                    <p>El cuerpo técnico dirige los entrenamientos, prepara la táctica y analiza a los rivales.</p>
                 </article>
                 <article>
-                    <p class="dato-nombre">Entrada</p>
-                    <h3>GRATIS, A TODOS LOS PARTIDOS</h3>
-                    <p>Disfruta de los partidos locales con nuestra afición.</p>
+                    <p class="dato-nombre">Afición</p>
+                    <h3>ENTRADA GRATUITA</h3>
+                    <p>Ven al Bit Arena y anima al Byte City FC en los partidos que jugamos en casa.</p>
                 </article>
+            </div>
+        </section>
+
+        <section id="seccionGaleria" aria-labelledby="tituloGaleria">
+            <div class="galeria-cabecera">
+                <h2 id="tituloGaleria">Noticias</h2>
+                <a class="galeria-ver-todo" href="pages/actualidad.html">Ver todas las noticias</a>
+            </div>
+            <div class="galeria-publicaciones">
+                <a href="pages/actualidad.html#noticia-jornada">
+                    <img src="img/noticias/Gemini_Generated_Image_uucoqruucoqruuco.jpg" alt="">
+                    <h3>El Byte City FC suma tres puntos con un 1–0</h3>
+                    <p>Un solo gol decidió el encuentro de la jornada 5. El equipo mantuvo la portería a cero y se llevó la victoria por la mínima.</p>
+                </a>
+                <a href="pages/partidos.html#proximos-partidos">
+                    <img src="img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg" alt="">
+                    <h3>El Byte City FC afronta la jornada 16</h3>
+                    <p>El club presenta el cartel del próximo encuentro, previsto para el domingo 13 de diciembre a las 13:30.</p>
+                </a>
+                <a href="pages/actualidad.html#noticia-temporada">
+                    <img src="img/noticias/Bienvenido%20a%20Byte%20City%20FC%202026_2027.png" alt="">
+                    <h3>David Navarro se suma al Byte City FC</h3>
+                    <p>El club da la bienvenida a Navarro para la temporada 2026–2027 con una presentación en la que luce la camiseta blanca del equipo.</p>
+                </a>
+                <a href="pages/actualidad.html#noticia-comparativa">
+                    <img src="img/noticias/Comparativa%20futbol%C3%ADstica_%20Real%20Madrid%20y%20ByteCity%20FC.png" alt="">
+                    <h3>El Byte City FC y el Real Madrid, en cifras</h3>
+                    <p>La comparativa enfrenta al Madrid de la 2011–2012 con el Byte City de la 2026–2027 en dos datos: porcentaje de victorias y goles por partido.</p>
+                </a>
             </div>
         </section>
 

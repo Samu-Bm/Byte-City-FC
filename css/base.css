@@ -76,35 +76,141 @@ body {
     text-align: center;
 }
 
+body:has(.hero-escudo[src*="presentacion-equipacion"]) {
+    --color-fondo-claro: #F4F6F2;
+    --color-superficie-clara: #FFFFFF;
+    --color-texto-claro: #171D1A;
+    --color-secundario-claro: #5E6863;
+    --color-borde-claro: #CDD5D0;
+
+    background-color: var(--color-fondo-claro);
+    background-image:
+        linear-gradient(rgba(244, 246, 242, 0.88), rgba(244, 246, 242, 0.88)),
+        url("../img/fondo web.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: center, center;
+    background-size: cover, cover;
+    background-attachment: fixed, fixed;
+    color: var(--color-texto-claro);
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) #menuNavegacion {
+    background-color: #080F0E;
+    border-bottom: 1px solid #252B2A;
+    color: #F5F7F5;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .navbar-lista a {
+    color: #F5F7F5;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .navbar-lista a:hover,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .navbar-lista a[aria-current="page"] {
+    color: #B6FF00;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .navbar-socio {
+    border-color: #B6FF00;
+}
+
 #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) {
-    height: 560px;
+    height: 520px;
     display: grid;
-    grid-template-columns: minmax(0, 48%) minmax(0, 52%);
+    grid-template-columns: minmax(0, 46%) minmax(0, 54%);
     align-items: center;
     gap: 0;
     padding: 0;
-    background: #080F0E;
+    background: transparent;
 }
 
 #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-contenido {
     width: auto;
-    max-width: 560px;
-    padding: 70px 40px 70px 100px;
+    max-width: 600px;
+    padding: 60px 48px 60px 100px;
 }
 
 #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) #tituloPrincipal {
-    font-size: 86px;
-    line-height: 0.9;
+    font-size: 76px;
+    line-height: 0.88;
+}
+
+#seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) #subtituloLema {
+    max-width: 480px;
+    margin: 24px 0 28px;
 }
 
 #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-escudo {
     position: relative;
     right: auto;
-    top: auto;
+    top: 24px;
     width: 100%;
-    height: 560px;
-    object-fit: cover;
+    height: 520px;
+    object-fit: contain;
     object-position: center;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) #subtituloLema,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .galeria-publicaciones p,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .pie-identidad p,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .pie-final p {
+    color: var(--color-secundario-claro);
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-kicker {
+    color: #668000;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-acciones a {
+    border-color: #668000;
+    color: var(--color-texto-claro);
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-acciones a:first-child {
+    background-color: #B6FF00;
+    color: #171D1A;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .galeria-publicaciones a {
+    border-color: var(--color-borde-claro);
+    background-color: var(--color-superficie-clara);
+    color: var(--color-texto-claro);
+    box-shadow: 0 8px 24px rgba(23, 29, 26, 0.08);
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) #seccionGaleria .galeria-publicaciones h3 {
+    flex: 0 0 52px;
+    box-sizing: border-box;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) #seccionGaleria .galeria-publicaciones p {
+    flex: 1;
+    box-sizing: border-box;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .galeria-publicaciones h3,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .galeria-cabecera h2 {
+    color: var(--color-texto-claro);
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .galeria-publicaciones h3 {
+    border-color: var(--color-borde-claro);
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) #piePagina {
+    background-color: #080F0E;
+    border-top: 1px solid #252B2A;
+    color: #F5F7F5;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .pie-navegacion h2,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .pie-navegacion a,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .pie-final a {
+    color: #F5F7F5;
+}
+
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .pie-navegacion a:hover,
+body:has(.hero-escudo[src*="presentacion-equipacion"]) .pie-final a:hover {
+    color: #B6FF00;
 }
 
 #seccionPrincipal {
@@ -810,6 +916,10 @@ body {
 }
 
 @media (min-width: 1101px) {
+    #seccionGaleria .galeria-publicaciones {
+        align-items: stretch;
+    }
+
     #seccionGaleria .galeria-publicaciones a {
         width: 31.3%;
     }
@@ -822,7 +932,20 @@ body {
         width: 18.4%;
     }
 
-    #seccionGaleria .galeria-publicaciones img,
+    #seccionGaleria .galeria-publicaciones a {
+        height: 520px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #seccionGaleria .galeria-publicaciones img {
+        flex: 0 0 430px;
+        height: 430px;
+        aspect-ratio: auto;
+        object-fit: contain;
+        background-color: #080F0E;
+    }
+
     #seccionQuienesSomos .galeria-publicaciones img {
         height: 430px;
         aspect-ratio: auto;

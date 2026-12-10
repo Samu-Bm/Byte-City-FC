@@ -1,0 +1,144 @@
+/* Página de Partidos */
+body:has(#proximos-partidos) {
+    --lima: #B6FF00;
+    --negro: #080F0E;
+    --gris: #252B2A;
+    --blanco: #F5F7F5;
+
+    margin: 0;
+    background-color: var(--negro);
+    color: var(--blanco);
+    font-family: system-ui, sans-serif;
+}
+
+/* Calendario */
+#proximos-partidos {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2.5rem 1rem 3rem;
+}
+
+#proximos-partidos > h2 {
+    margin: 0 0 2rem;
+    font-size: clamp(1.75rem, 5vw, 2.6rem);
+    line-height: 1.15;
+}
+
+#proximos-partidos .mes-partidos + .mes-partidos {
+    margin-top: 2rem;
+}
+
+#proximos-partidos .mes-partidos > h3 {
+    margin: 0 0 0.85rem;
+    padding-left: 0.65rem;
+    border-left: 3px solid var(--lima);
+    color: var(--lima);
+    font-size: 1.2rem;
+}
+
+/* Tarjeta de partido */
+#proximos-partidos .partido {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    padding: 1rem;
+    background-color: var(--gris);
+    border-radius: 0.65rem;
+}
+
+#proximos-partidos .fecha-partido,
+#proximos-partidos .informacion-partido {
+    display: grid;
+    justify-items: center;
+    gap: 0.35rem;
+    text-align: center;
+}
+
+#proximos-partidos .fecha-partido {
+    padding: 0.6rem;
+    background-color: var(--negro);
+    border-radius: 0.45rem;
+}
+
+#proximos-partidos .fecha-partido time,
+#proximos-partidos .informacion-partido time {
+    color: var(--lima);
+    font-weight: 800;
+}
+
+#proximos-partidos .informacion-partido time {
+    font-size: clamp(1.15rem, 3vw, 1.65rem);
+}
+
+#proximos-partidos .fecha-partido span {
+    font-size: 0.8rem;
+}
+
+#proximos-partidos .informacion-partido span {
+    padding: 0.2rem 0.45rem;
+    background-color: var(--lima);
+    color: var(--negro);
+    border-radius: 1rem;
+    font-size: 0.65rem;
+    font-weight: 800;
+}
+
+#proximos-partidos .equipo-local,
+#proximos-partidos .equipo-visitante {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+#proximos-partidos .equipo-visitante {
+    justify-content: flex-end;
+    text-align: right;
+}
+
+#proximos-partidos .partido h3 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+#proximos-partidos .partido img {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+/* Menú y tarjetas en móvil */
+@media (max-width: 640px) {
+    #proximos-partidos .partido {
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        gap: 0.65rem;
+        padding: 0.75rem;
+    }
+
+    #proximos-partidos .fecha-partido {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    #proximos-partidos .equipo-local,
+    #proximos-partidos .equipo-visitante {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-self: stretch;
+        text-align: center;
+    }
+
+    #proximos-partidos .equipo-visitante img {
+        order: -1;
+    }
+
+    #proximos-partidos .partido h3 {
+        font-size: 0.875rem;
+    }
+}

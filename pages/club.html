@@ -4,48 +4,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Club - Byte City FC</title>
-    <link rel="stylesheet" href="../css/base.css">
-    <link rel="stylesheet" href="../css/club.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../club.css">
 </head>
 <body>
     <header id="menuNavegacion">
-        <div class="navbar-principal">
+        <nav class="navbar-principal" aria-label="Menú principal">
             <a class="navbar-escudo" href="../index.html" aria-label="Ir al inicio">
                 <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
             </a>
             <ul class="navbar-lista">
-                <li><a href="../pages/club.html">Club</a></li>
+                <li><a href="../pages/club.html" aria-current="page">Club</a></li>
                 <li><a href="../pages/equipo.html">Equipo</a></li>
                 <li><a href="../pages/partidos.html">Partidos</a></li>
                 <li><a href="../pages/nuestra-piel.html">Nuestra piel</a></li>
                 <li><a href="../pages/actualidad.html">Actualidad</a></li>
                 <li class="navbar-enlace-socio"><a href="../pages/hazte-socio.html" class="navbar-socio">Hazte socio</a></li>
             </ul>
-        </div>
+        </nav>
     </header>
 
-    <main>
-        <h1>Club</h1>
-        <section id="historia">
-            <h2>Historia</h2>
-            <p>Byte City FC nació como un proyecto futbolístico dentro del ciclo de Desarrollo de Aplicaciones Web. El club representa la unión entre tecnología, creatividad y pasión por el deporte.</p>
+    <main class="club-pagina">
+        <section class="club-hero" aria-labelledby="titulo-club">
+            <div class="club-hero-contenido">
+                <p class="club-kicker">Byte City FC</p>
+                <h1 id="titulo-club">El club</h1>
+                <p class="club-lema">Tecnología, creatividad y pasión por el deporte.</p>
+            </div>
         </section>
-        <section id="estadio">
-            <h2>Estadio</h2>
-            <p>El equipo juega como local en el Estadio Bit Arena, situado en Ciudad Byte.</p>
-            <address>Calle del Algoritmo, 12 · 01100 Ciudad Byte</address>
+
+        <section class="club-historia" id="historia" aria-labelledby="titulo-historia">
+            <div class="club-seccion-cabecera">
+                <p>01</p>
+                <h2 id="titulo-historia">Historia</h2>
+            </div>
+            <div class="club-historia-grid">
+                <p class="club-historia-texto">Byte City FC nació como un proyecto futbolístico dentro del ciclo de Desarrollo de Aplicaciones Web. El club representa la unión entre tecnología, creatividad y pasión por el deporte.</p>
+                <div class="club-identidad">
+                    <p>Nuestra identidad</p>
+                    <strong>PLAY · CODE · WIN</strong>
+                </div>
+            </div>
         </section>
-        <section id="aficion">
-            <h2>Afición</h2>
-            <p>La afición de Byte City FC respalda al equipo en cada partido, tanto en el Estadio Bit Arena como fuera de él.</p>
-            <img width="300" src="../img/noticias/Gemini_Generated_Image_uucoqruucoqruuco.jpg" alt="Aficionados de Byte City FC">
-            <p>Más de 12.500 socios activos forman parte de la comunidad del club.</p>
+
+        <section class="club-estadio" id="estadio" aria-labelledby="titulo-estadio">
+            <div class="club-estadio-mapa">
+                <img src="../Estadio cyberpunk Byte City con NVIDIA.png" alt="Estadio Byte Arena iluminado con estilo cyberpunk">
+                <span>Bit Arena</span>
+            </div>
+            <div class="club-estadio-info">
+                <div class="club-seccion-cabecera">
+                    <p>02</p>
+                    <h2 id="titulo-estadio">Estadio</h2>
+                </div>
+                <p>El equipo juega como local en el Estadio Bit Arena, situado en Ciudad Byte.</p>
+                <address>
+                    <span>Dirección</span>
+                    Calle del Algoritmo, 12<br>
+                    01100 Ciudad Byte
+                </address>
+            </div>
+        </section>
+
+        <section class="club-aficion" id="aficion" aria-labelledby="titulo-aficion">
+            <div class="club-aficion-imagen">
+                <img src="../img/noticias/Gemini_Generated_Image_uucoqruucoqruuco.jpg" alt="Aficionados de Byte City FC">
+            </div>
+            <div class="club-aficion-info">
+                <div class="club-seccion-cabecera">
+                    <p>03</p>
+                    <h2 id="titulo-aficion">Afición</h2>
+                </div>
+                <p>La afición de Byte City FC respalda al equipo en cada partido, tanto en el Estadio Bit Arena como fuera de él.</p>
+                <div class="club-socios">
+                    <strong>12.500+</strong>
+                    <span>socios activos forman parte de la comunidad del club</span>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Byte City FC</p>
-        <p><a href="contacto.html">Contacto</a> · <a href="legal.html">Aviso legal</a></p>
+    <footer id="piePagina">
+        <div class="pie-contenido">
+            <div class="pie-identidad">
+                <a href="../index.html" class="pie-marca">
+                    <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="">
+                    <span>BYTE CITY FC</span>
+                </a>
+                <p>Fútbol con código en las venas.</p>
+                <p>Ciudad Byte · Temporada 2026/2027</p>
+            </div>
+            <nav class="pie-navegacion" aria-label="Navegación del pie">
+                <h2>Secciones</h2>
+                <a href="../index.html">Inicio</a>
+                <a href="club.html">Club</a>
+                <a href="equipo.html">Equipo</a>
+                <a href="partidos.html">Partidos</a>
+                <a href="actualidad.html">Actualidad</a>
+            </nav>
+        </div>
+        <div class="pie-final">
+            <p>&copy; 2026 Byte City FC · Proyecto educativo</p>
+            <p><a href="legal.html">Aviso legal</a><a href="contacto.html">Contacto</a></p>
+        </div>
     </footer>
 </body>
-</html>
+</html> 

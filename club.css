@@ -1,0 +1,362 @@
+/* Estilos exclusivos de la página Club */
+.club-pagina {
+    width: min(1180px, calc(100% - 48px));
+    margin: 48px auto 0;
+}
+
+.club-hero {
+    min-height: 330px;
+    display: flex;
+    align-items: flex-end;
+    box-sizing: border-box;
+    padding: 56px;
+    border: 1px solid #252B2A;
+    border-radius: 20px;
+    background:
+        linear-gradient(90deg, rgba(8, 15, 14, 0.96) 0%, rgba(8, 15, 14, 0.76) 48%, rgba(8, 15, 14, 0.16) 100%),
+        url("La noche del Bit Arena.png") center 45% / cover no-repeat;
+}
+
+.club-kicker {
+    margin: 0 0 12px;
+    color: #B6FF00;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.club-hero h1 {
+    margin: 0;
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: clamp(72px, 9vw, 120px);
+    line-height: 0.82;
+    text-transform: uppercase;
+}
+
+.club-lema {
+    margin: 24px 0 0;
+    color: #E4E7DF;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.club-historia,
+.club-estadio,
+.club-aficion {
+    border: 1px solid #252B2A;
+    border-radius: 20px;
+    background-color: #080F0E;
+}
+
+#estadio.club-estadio {
+    width: 100%;
+    float: none;
+}
+
+#historia.club-historia {
+    width: 100%;
+    float: none;
+    margin-top: 24px;
+    padding: 48px;
+    box-sizing: border-box;
+}
+
+#historia.club-historia .club-seccion-cabecera h2 {
+    margin: 0;
+    font-size: clamp(38px, 5vw, 58px);
+}
+
+#historia.club-historia .club-historia-texto {
+    max-width: 720px;
+    margin: 0;
+    color: #E4E7DF;
+    font-size: clamp(24px, 3vw, 38px);
+    line-height: 1.35;
+}
+
+.club-seccion-cabecera {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.club-seccion-cabecera p {
+    margin: 0;
+    color: #B6FF00;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.club-seccion-cabecera h2 {
+    margin: 0;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.club-historia-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+    gap: 48px;
+    align-items: end;
+}
+
+.club-historia-texto {
+    max-width: 720px;
+    margin: 0;
+    color: #E4E7DF;
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: clamp(24px, 3vw, 38px);
+    line-height: 1.35;
+}
+
+.club-identidad {
+    min-height: 120px;
+    padding: 24px;
+    box-sizing: border-box;
+    border-left: 3px solid #B6FF00;
+    border-radius: 12px;
+    background-color: #252B2A;
+}
+
+.club-identidad p {
+    margin: 0 0 18px;
+    color: #A9B0AE;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.club-identidad strong {
+    color: #B6FF00;
+    font-size: clamp(17px, 2vw, 20px);
+    line-height: 1.4;
+}
+
+.club-estadio,
+.club-aficion {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 24px;
+}
+
+.club-estadio-mapa,
+.club-aficion-imagen {
+    position: relative;
+    border-radius: 16px;
+    min-height: 430px;
+    overflow: hidden;
+}
+
+.club-estadio-mapa img,
+.club-aficion-imagen img {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.club-estadio-mapa img {
+    object-position: center;
+}
+
+.club-aficion-imagen img {
+    object-position: center 22%;
+}
+
+.club-estadio-mapa span {
+    position: absolute;
+    left: 24px;
+    bottom: 24px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: #B6FF00;
+    color: #080F0E;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.club-estadio-info,
+.club-aficion-info {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.club-estadio-info .club-seccion-cabecera {
+    margin-bottom: 20px;
+}
+
+#estadio.club-estadio .club-estadio-info,
+#estadio.club-estadio .club-estadio-mapa {
+    width: auto;
+}
+
+.club-estadio-info > p,
+.club-aficion-info > p {
+    max-width: 520px;
+    margin: 0 0 24px;
+    color: #A9B0AE;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.club-estadio-info address {
+    max-width: 520px;
+    box-sizing: border-box;
+    padding: 18px 20px;
+    border: 1px solid #252B2A;
+    border-radius: 12px;
+    background-color: #151A19;
+    font-style: normal;
+    line-height: 1.55;
+}
+
+.club-estadio-info address span {
+    display: block;
+    margin-bottom: 8px;
+    color: #B6FF00;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+#aficion.club-aficion {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.club-aficion {
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
+}
+
+.club-socios {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+    padding-top: 24px;
+    border-top: 1px solid #252B2A;
+}
+
+.club-socios strong {
+    color: #F5F7F5;
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 48px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.club-socios span {
+    max-width: 230px;
+    color: #B6FF00;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+    #historia.club-historia,
+    .club-historia {
+        width: 100%;
+        float: none;
+    }
+
+    .club-historia-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    #estadio.club-estadio,
+    #aficion.club-aficion,
+    .club-estadio,
+    .club-aficion {
+        width: 100%;
+        float: none;
+        grid-template-columns: 1fr;
+    }
+
+    .club-estadio-mapa,
+    .club-aficion-imagen {
+        min-height: 320px;
+    }
+
+    .club-aficion-imagen {
+        order: 2;
+    }
+
+    .club-aficion-info {
+        order: 1;
+    }
+}
+
+@media (max-width: 700px) {
+    .club-pagina {
+        width: calc(100% - 32px);
+        margin-top: 24px;
+    }
+
+    .club-hero {
+        min-height: 260px;
+        padding: 32px 24px;
+    }
+
+    .club-hero h1 {
+        font-size: 58px;
+        line-height: 0.9;
+    }
+
+    .club-lema {
+        max-width: 280px;
+        margin-top: 18px;
+        font-size: 14px;
+    }
+
+    #historia.club-historia,
+    .club-historia,
+    .club-estadio-info,
+    .club-aficion-info {
+        padding: 28px 24px;
+    }
+
+    .club-seccion-cabecera {
+        margin-bottom: 24px;
+    }
+
+    .club-seccion-cabecera h2 {
+        font-size: 36px;
+    }
+
+    #historia.club-historia .club-historia-texto,
+    .club-historia-texto {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+
+    .club-estadio-mapa,
+    .club-aficion-imagen {
+        min-height: 240px;
+    }
+
+    .club-estadio-info > p,
+    .club-aficion-info > p {
+        font-size: 15px;
+    }
+
+    .club-socios {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .club-socios strong {
+        font-size: 42px;
+    }
+}

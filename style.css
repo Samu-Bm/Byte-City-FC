@@ -7,7 +7,7 @@ html {
 body {
     margin: 0;
     background-color: #080F0E;
-    background-image: url("img/fondo web.svg");
+    background-image: url("../img/fondo web.svg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -83,7 +83,7 @@ body {
     padding: 180px 100px;
     background:
         linear-gradient(90deg, #080F0E 0%, rgba(8, 15, 14, 0.94) 34%, rgba(8, 15, 14, 0.36) 68%, rgba(8, 15, 14, 0.18) 100%),
-        url("img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right 28% no-repeat;
+        url("../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right 28% no-repeat;
     background-size:cover;
 }
 
@@ -586,7 +586,7 @@ body {
         padding: 240px 24px 40px;
         background:
             linear-gradient(180deg, rgba(8, 15, 14, 0.12), rgba(8, 15, 14, 0.52), #080F0E),
-            url("img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right top no-repeat;
+            url("../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right top no-repeat;
         background-size: cover;
     }
 

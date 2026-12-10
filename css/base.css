@@ -1,0 +1,893 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=DM+Serif+Display&display=swap");
+
+html {
+    font-family: "Manrope", "Trebuchet MS", sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #080F0E;
+    background-image: url("../img/fondo web.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #F5F7F5;
+}
+
+#menuNavegacion {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    width: 100%;
+    background-color: #080F0E;
+    color: #F5F7F5;
+}
+
+.navbar-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    min-height: 76px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+.navbar-escudo img {
+    display: block;
+    width: 56px;
+}
+
+.navbar-lista {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navbar-lista a {
+    display: block;
+    color: #B6FF00;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.navbar-lista a:hover,
+.navbar-lista a[aria-current="page"] {
+    color: #F5F7F5;
+}
+
+.navbar-enlace-socio {
+    margin-left: auto;
+}
+
+.navbar-socio {
+    padding: 9px 12px;
+    border: 1px solid #B6FF00;
+    text-align: center;
+}
+
+#seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) {
+    height: 560px;
+    display: grid;
+    grid-template-columns: minmax(0, 48%) minmax(0, 52%);
+    align-items: center;
+    gap: 0;
+    padding: 0;
+    background: #080F0E;
+}
+
+#seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-contenido {
+    width: auto;
+    max-width: 560px;
+    padding: 70px 40px 70px 100px;
+}
+
+#seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) #tituloPrincipal {
+    font-size: 86px;
+    line-height: 0.9;
+}
+
+#seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-escudo {
+    position: relative;
+    right: auto;
+    top: auto;
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#seccionPrincipal {
+    position: relative;
+    height: 650px;
+    box-sizing: border-box;
+    padding: 180px 100px;
+    background:
+        linear-gradient(90deg, #080F0E 0%, rgba(8, 15, 14, 0.94) 34%, rgba(8, 15, 14, 0.36) 68%, rgba(8, 15, 14, 0.18) 100%),
+        url("../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right 28% no-repeat;
+    background-size:cover;
+}
+
+.hero-contenido {
+    width: 600px;
+}
+
+.hero-kicker {
+    margin: 0 0 16px;
+    color: #B6FF00;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+#tituloPrincipal {
+    margin: 0;
+    font-size: 110px;
+    line-height: 0.78;
+    text-transform: uppercase;
+}
+
+#tituloPrincipal .titulo-city {
+    color: #B6FF00;
+    font-family: "DM Serif Display", Georgia, serif;
+}
+
+#subtituloLema {
+    margin: 28px 0 30px;
+    color: #F5F7F5;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.hero-acciones a {
+    display: inline-block;
+    min-height: 48px;
+    margin-right: 12px;
+    padding: 14px 20px 0;
+    box-sizing: border-box;
+    border: 1px solid #B6FF00;
+    color: #F5F7F5;
+    text-decoration: none;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.hero-acciones a:first-child {
+    background-color: #B6FF00;
+    color: #080F0E;
+}
+
+.hero-acciones a:hover {
+    background-color: #F5F7F5;
+    border-color: #F5F7F5;
+    color: #080F0E;
+}
+
+.hero-escudo {
+    position: absolute;
+    right: 100px;
+    top: 175px;
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+#seccionProximoPartido,
+#seccionQuienesSomos,
+#seccionGaleria {
+    box-sizing: border-box;
+    padding: 28px;
+    border: 1px solid #252B2A;
+    border-radius: 20px;
+    background-color: #080F0E;
+    box-shadow: 0 0 16px rgba(0, 0, 0, 0.6);
+}
+
+#seccionProximoPartido {
+    width: 90%;
+    max-width: 960px;
+    margin: 70px auto;
+}
+
+#seccionProximoPartido h2 {
+    margin: 0 0 16px;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.entrada-partido {
+    display: flex;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #E4E7DF;
+    color: #080F0E;
+}
+
+.entrada-encuentro {
+    width: 75%;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+#seccionProximoPartido table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#seccionProximoPartido caption {
+    padding: 6px 0 10px;
+    border-bottom: 1px solid #A9B0AE;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+#seccionProximoPartido td {
+    padding: 28px 8px 16px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.partido-equipo {
+    width: 40%;
+    font-size: 21px;
+}
+
+.partido-equipo img {
+    width: 108px;
+    height: 108px;
+    display: block;
+    margin: 0 auto 10px;
+    object-fit: contain;
+}
+
+.partido-resultado {
+    width: 20%;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+#seccionProximoPartido caption span,
+.partido-resultado span {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background-color: #080F0E;
+    color: #B6FF00;
+}
+
+.partido-resultado time {
+    display: block;
+    margin-top: 6px;
+    font-size: 26px;
+}
+
+.entrada-datos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 25%;
+    padding: 24px 16px;
+    box-sizing: border-box;
+    border: 0 dashed #7E8986;
+    border-left-width: 1px;
+    background-color: #D7DED4;
+    text-align: center;
+}
+
+.entrada-datos p {
+    margin: 0 0 10px;
+}
+
+.entrada-acceso {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.entrada-datos a {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: #080F0E;
+    color: #B6FF00;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.entrada-datos a:hover {
+    text-decoration: underline;
+}
+
+#seccionQuienesSomos {
+    width: 82%;
+    max-width: 1100px;
+    margin: 80px auto;
+}
+
+.quienes-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    padding-bottom: 32px;
+}
+
+#historia {
+    float: left;
+    width: 48%;
+    padding: 20px 50px 20px 0;
+    box-sizing: border-box;
+}
+
+.quienes-superior #historia {
+    width: 56%;
+    padding: 0;
+}
+
+#historia h2 {
+    margin: 0 0 26px;
+    font-size: 42px;
+}
+
+#historia p {
+    max-width: 620px;
+    margin: 0 0 14px;
+    color: #A9B0AE;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.quienes-acciones {
+    margin-top: 24px;
+}
+
+.quienes-acciones a {
+    display: inline-block;
+    margin-right: 12px;
+    padding: 13px 18px;
+    border: 1px solid #B6FF00;
+    color: #F5F7F5;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.quienes-acciones a:first-child {
+    background-color: #080F0E;
+}
+
+.quienes-acciones a:last-child {
+    border-color: #252B2A;
+}
+
+#estadio {
+    float: right;
+    width: 48%;
+    box-sizing: border-box;
+}
+
+.quienes-superior #estadio {
+    display: flex;
+    align-items: center;
+    width: 39%;
+}
+
+.estadio-mapa {
+    position: relative;
+    width: 100%;
+    min-height: 240px;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #252B2A;
+}
+
+.estadio-mapa img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.15);
+}
+
+.estadio-mapa address {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    padding: 8px;
+    background-color: #080F0E;
+    color: #F5F7F5;
+    font-size: 11px;
+    font-style: normal;
+}
+
+.quienes-datos {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 35px;
+    border-top: 1px solid #252B2A;
+}
+
+.quienes-datos article {
+    width: 31.3%;
+    min-height: 190px;
+    padding: 28px;
+    box-sizing: border-box;
+    background-color: #252B2A;
+    border-radius: 20px;
+    box-shadow: 0 0 16px rgba(0, 0, 0, 0.6);
+}
+
+.quienes-datos .dato-nombre {
+    margin: 0 0 16px;
+    color: #7E8986;
+    font-size: 12px;
+}
+
+.quienes-datos h3 {
+    margin: 0 0 16px;
+    font-size: 24px;
+}
+
+.quienes-datos article p:last-child {
+    margin: 0;
+    color: #A9B0AE;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#seccionGaleria {
+    width: 78%;
+    max-width: 1480px;
+    margin: 70px auto;
+}
+
+#seccionGaleria .galeria-publicaciones {
+    justify-content: space-between;
+}
+
+#seccionGaleria .galeria-publicaciones a {
+    width: 31.3%;
+}
+
+#seccionQuienesSomos:has(.galeria-publicaciones) {
+    width: 78%;
+    max-width: 1480px;
+}
+
+#seccionQuienesSomos .galeria-publicaciones {
+    justify-content: space-between;
+}
+
+#seccionQuienesSomos .galeria-publicaciones a {
+    width: 18.4%;
+}
+
+.galeria-cabecera {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 36px;
+}
+
+#tituloGaleria {
+    margin: 0;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+.galeria-ver-todo {
+    color: #B6FF00;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.galeria-publicaciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px 0;
+}
+
+.galeria-publicaciones a {
+    display: block;
+    width: 23.7%;
+    box-sizing: border-box;
+    overflow: hidden;
+    border: 1px solid #252B2A;
+    box-shadow: 0 0 16px rgba(0, 0, 0, 0.6);
+    background-color: #080F0E;
+    color: #F5F7F5;
+    text-decoration: none;
+}
+
+.galeria-publicaciones img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 9 / 14;
+    object-fit: contain;
+}
+
+.galeria-publicaciones h3 {
+    margin: 0;
+    padding: 18px 14px 0;
+    border-top: 1px solid #252B2A;
+    font-size: 16px;
+}
+
+.galeria-publicaciones p {
+    margin: 8px 14px 18px;
+    color: #A9B0AE;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.galeria-publicaciones a:hover h3,
+.galeria-ver-todo:hover {
+    text-decoration: underline;
+}
+
+#piePagina {
+    margin-top: 80px;
+    background-color: #080F0E;
+    border-top: 1px solid #252B2A;
+    color: #F5F7F5;
+}
+
+.pie-contenido {
+    display: flex;
+    width: 90%;
+    margin: 0 auto;
+    padding: 50px 0 40px;
+}
+
+.pie-identidad {
+    width: 55%;
+    box-sizing: border-box;
+    padding-right: 40px;
+}
+
+.pie-navegacion {
+    width: 45%;
+}
+
+
+.pie-marca {
+    display: block;
+    margin-bottom: 18px;
+    color: #F5F7F5;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.pie-marca img {
+    width: 38px;
+    height: 38px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.pie-identidad p {
+    color: #A9B0AE;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.pie-navegacion h2 {
+    margin: 0 0 18px;
+    color: #F5F7F5;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.pie-navegacion a {
+    float: left;
+    display: block;
+    width: 50%;
+    margin-bottom: 10px;
+    color: #A9B0AE;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.pie-navegacion a:hover,
+.pie-final a:hover {
+    color: #B6FF00;
+}
+
+
+.pie-final {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 5%;
+    border-top: 1px solid #252B2A;
+}
+
+.pie-final p {
+    margin: 8px 0;
+    color: #A9B0AE;
+    font-size: 12px;
+}
+
+.pie-final p:last-child a {
+    margin-left: 18px;
+    color: #A9B0AE;
+    text-decoration: none;
+}
+
+@media (max-width: 1100px) {
+    #seccionPrincipal {
+        height: auto;
+        padding: 240px 24px 40px;
+        background:
+            linear-gradient(180deg, rgba(8, 15, 14, 0.12), rgba(8, 15, 14, 0.52), #080F0E),
+            url("../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right top no-repeat;
+        background-size: cover;
+    }
+
+    .hero-contenido {
+        width: 100%;
+    }
+
+    #tituloPrincipal {
+        font-size: 70px;
+    }
+
+    .hero-escudo {
+        top: 24px;
+        right: 24px;
+        width: 140px;
+        height: 140px;
+    }
+}
+
+@media (max-width: 700px) {
+    #seccionGaleria {
+        width: 90%;
+        margin: 50px auto;
+    }
+
+    #tituloGaleria {
+        font-size: 30px;
+    }
+
+    #seccionGaleria .galeria-publicaciones a,
+    #seccionQuienesSomos .galeria-publicaciones a {
+        width: 49%;
+    }
+
+    #menuNavegacion {
+        position: static;
+    }
+
+    .navbar-principal {
+        padding: 8px 12px;
+        gap: 12px;
+        border-bottom: 1px solid #252B2A;
+    }
+
+    .navbar-escudo img {
+        width: 42px;
+    }
+
+    .navbar-lista {
+        gap: 4px 12px;
+    }
+
+    .navbar-lista a {
+        padding: 7px 0;
+    }
+
+    .navbar-enlace-socio {
+        margin-left: 0;
+    }
+
+    .navbar-lista .navbar-socio {
+        padding: 5px 8px;
+    }
+
+    #seccionQuienesSomos {
+        width: 90%;
+        margin: 50px auto;
+    }
+
+    .quienes-superior {
+        display: block;
+        padding-bottom: 24px;
+    }
+
+    #seccionQuienesSomos #historia,
+    #seccionQuienesSomos #estadio {
+        float: none;
+        width: 100%;
+    }
+
+    #seccionQuienesSomos #historia {
+        padding: 20px 0;
+    }
+
+    .quienes-acciones a {
+        margin-bottom: 8px;
+    }
+
+    .quienes-datos {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .quienes-datos article {
+        width: 100%;
+        min-height: auto;
+        padding: 20px;
+    }
+
+    #seccionGaleria .galeria-publicaciones a,
+    #seccionQuienesSomos .galeria-publicaciones a {
+        width: 100%;
+    }
+
+    #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) {
+        height: auto;
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+
+    #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-contenido {
+        max-width: none;
+        padding: 50px 18px;
+    }
+
+    #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) #tituloPrincipal {
+        font-size: 46px;
+    }
+
+    #seccionPrincipal:has(.hero-escudo[src*="presentacion-equipacion"]) .hero-escudo {
+        height: 360px;
+    }
+
+    #seccionPrincipal {
+        padding: 190px 18px 30px;
+    }
+
+    #tituloPrincipal {
+        font-size: 46px;
+        line-height: 1;
+    }
+
+    #subtituloLema {
+        margin: 20px 0;
+        font-size: 13px;
+    }
+
+    .hero-acciones a {
+        display: block;
+        width: 100%;
+        max-width: 280px;
+        margin: 0 0 10px;
+    }
+
+    .hero-escudo {
+        top: 18px;
+        right: 18px;
+        width: 90px;
+        height: 90px;
+    }
+
+    #seccionProximoPartido {
+        margin: 40px auto;
+    }
+
+    #seccionProximoPartido h2 {
+        font-size: 24px;
+    }
+
+    .entrada-partido {
+        display: block;
+    }
+
+    .entrada-encuentro,
+    .entrada-datos {
+        width: 100%;
+        padding: 14px;
+    }
+}
+
+@media (min-width: 1101px) {
+    #seccionGaleria .galeria-publicaciones a {
+        width: 31.3%;
+    }
+
+    #seccionQuienesSomos .galeria-publicaciones {
+        justify-content: space-between;
+    }
+
+    #seccionQuienesSomos .galeria-publicaciones a {
+        width: 18.4%;
+    }
+
+    #seccionGaleria .galeria-publicaciones img,
+    #seccionQuienesSomos .galeria-publicaciones img {
+        height: 430px;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+
+    #seccionGaleria .galeria-publicaciones h3,
+    #seccionQuienesSomos .galeria-publicaciones h3,
+    #seccionGaleria .galeria-publicaciones p,
+    #seccionQuienesSomos .galeria-publicaciones p {
+        box-sizing: border-box;
+    }
+}
+
+    .entrada-datos {
+        border-width: 1px 0 0;
+    }
+
+    #seccionProximoPartido td {
+        padding: 12px 4px 4px;
+    }
+
+    .partido-equipo img {
+        width: 64px;
+        height: 64px;
+    }
+
+    .partido-equipo {
+        font-size: 14px;
+    }
+
+    .partido-resultado time {
+        font-size: 18px;
+    }
+
+    #seccionQuienesSomos h2 {
+        font-size: 30px;
+    }
+
+    .estadio-mapa {
+        min-height: 190px;
+    }
+
+    #piePagina {
+        margin-top: 50px;
+    }
+
+    .pie-contenido,
+    .pie-final {
+        flex-direction: column;
+    }
+
+    .pie-identidad,
+    .pie-navegacion {
+        width: 100%;
+        margin-bottom: 30px;
+        padding-right: 0;
+    }
+
+    .pie-navegacion a {
+        float: none;
+        width: 100%;
+    }
+
+    .pie-final p:last-child a {
+        margin: 0 18px 0 0;
+    }
+}

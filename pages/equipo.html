@@ -1,201 +1,246 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Equipo</title>
-    <link rel="stylesheet" href="../style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipo - Byte City FC</title>
+    <link rel="icon" href="../img/escudo/Escudo-Sin-Fondo.png">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/equipo.css">
 </head>
 <body>
 
-  <header id="menuNavegacion">
-        <div class="navbar-principal">
+    <header id="menuNavegacion">
+        <nav class="navbar-principal" aria-label="Menú principal">
             <a class="navbar-escudo" href="../index.html" aria-label="Ir al inicio">
                 <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
             </a>
             <ul class="navbar-lista">
                 <li><a href="../pages/club.html">Club</a></li>
-                <li><a href="../pages/equipo.html">Equipo</a></li>
+                <li><a href="../pages/equipo.html" aria-current="page">Equipo</a></li>
                 <li><a href="../pages/partidos.html">Partidos</a></li>
                 <li><a href="../pages/nuestra-piel.html">Nuestra piel</a></li>
                 <li><a href="../pages/actualidad.html">Actualidad</a></li>
                 <li class="navbar-enlace-socio"><a href="../pages/hazte-socio.html" class="navbar-socio">Hazte socio</a></li>
             </ul>
-        </div>
+        </nav>
     </header>
 
-  <main>
-    <h1>Equipo</h1>
+    <main class="plantilla-pagina">
+        <div class="plantilla-contenedor">
+        <header class="plantilla-cabecera">
+            <p class="plantilla-temporada">Temporada 2026/27 · 12 jugadores</p>
+            <h1>Plantilla</h1>
+            <p class="plantilla-subtitulo">Los que defienden la camiseta esta temporada, organizados por líneas y con su dorsal.</p>
+        </header>
 
-    <section>
-      <h2>Porteros</h2>
-      <div>
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Álvaro Ruiz">
-          <h3>Álvaro Ruiz</h3>
-          <p>Portero</p>
-          <p>Dorsal 1</p>
-        </article>
+        <section class="plantilla-linea" aria-labelledby="titulo-porteros">
+            <div class="linea-info">
+                <h2 id="titulo-porteros">Porteros</h2>
+                <p>2 jugadores</p>
+            </div>
+            <div class="linea-grid">
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/Portero1.png" alt="Hugo Valderrama, dorsal 1">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">1</span>
+                        <h3 class="jugador-nombre">Hugo Valderrama</h3>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Marc Soler">
-          <h3>Marc Soler</h3>
-          <p>Portero</p>
-          <p>Dorsal 13</p>
-        </article>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/Portero2.png" alt="Lucas Lindqvist, dorsal 13">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">13</span>
+                        <h3 class="jugador-nombre">Lucas Lindqvist</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Iker Domingo">
-          <h3>Iker Domingo</h3>
-          <p>Portero</p>
-          <p>Dorsal 25</p>
-        </article>
-      </div>
-    </section>
+        <section class="plantilla-linea" aria-labelledby="titulo-defensas">
+            <div class="linea-info">
+                <h2 id="titulo-defensas">Defensas</h2>
+                <p>4 jugadores</p>
+            </div>
+            <div class="linea-grid">
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/segundo.png" alt="Marcos Delgado, dorsal 2">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">2</span>
+                        <h3 class="jugador-nombre">Marcos Delgado</h3>
+                    </div>
+                </article>
 
-    <section>
-      <h2>Defensas</h2>
-      <div>
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Pau Ferrer">
-          <h3>Pau Ferrer</h3>
-          <p>Defensa</p>
-          <p>Dorsal 2</p>
-        </article>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/tercero.png" alt="Mateo Salgado, dorsal 3">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">3</span>
+                        <h3 class="jugador-nombre">Mateo Salgado</h3>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Hugo Navarro">
-          <h3>Hugo Navarro</h3>
-          <p>Defensa</p>
-          <p>Dorsal 3</p>
-        </article>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/cuarto.png" alt="Ibrahima Koné, dorsal 4">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">4</span>
+                        <h3 class="jugador-nombre">Ibrahima Koné</h3>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Adrià Vidal">
-          <h3>Adrià Vidal</h3>
-          <p>Defensa</p>
-          <p>Dorsal 4</p>
-        </article>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/Jugador11.png" alt="Diego Mendoza, dorsal 5">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">5</span>
+                        <h3 class="jugador-nombre">Diego Mendoza</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Sergi Mora">
-          <h3>Sergi Mora</h3>
-          <p>Defensa</p>
-          <p>Dorsal 5</p>
-        </article>
+        <section class="plantilla-linea" aria-labelledby="titulo-centrocampistas">
+            <div class="linea-info">
+                <h2 id="titulo-centrocampistas">Centrocampistas</h2>
+                <p>3 jugadores</p>
+            </div>
+            <div class="linea-grid">
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/quinto.png" alt="Pablo Santamaría, dorsal 6">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">6</span>
+                        <h3 class="jugador-nombre">Pablo Santamaría</h3>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Dani Pons">
-          <h3>Dani Pons</h3>
-          <p>Defensa</p>
-          <p>Dorsal 15</p>
-        </article>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/sexta.png" alt="Nicolás Herrero, dorsal 8">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">8</span>
+                        <h3 class="jugador-nombre">Nicolás Herrero</h3>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Biel Cano">
-          <h3>Biel Cano</h3>
-          <p>Defensa</p>
-          <p>Dorsal 23</p>
-        </article>
-      </div>
-    </section>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/Jugador13.png" alt="Kenji Takahashi, dorsal 14">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">14</span>
+                        <h3 class="jugador-nombre">Kenji Takahashi</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-    <section>
-      <h2>Centrocampistas</h2>
-      <div>
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Jordi Casals">
-          <h3>Jordi Casals</h3>
-          <p>Centrocampista</p>
-          <p>Dorsal 6</p>
-        </article>
+        <section class="plantilla-linea" aria-labelledby="titulo-delanteros">
+            <div class="linea-info">
+                <h2 id="titulo-delanteros">Delanteros</h2>
+                <p>3 jugadores</p>
+            </div>
+            <div class="linea-grid">
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/7eb74ac8-24ce-4ee5-a89c-37ae0e8f5063.png" alt="David Castellanos, dorsal 7">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">7</span>
+                        <h3 class="jugador-nombre">David Castellanos</h3>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Nil Roca">
-          <h3>Nil Roca</h3>
-          <p>Centrocampista</p>
-          <p>Dorsal 8</p>
-        </article>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/c2b693a7-67e3-48e9-b50e-543fc3cf73b0.png" alt="Samuel Osei, dorsal 9">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">9</span>
+                        <h3 class="jugador-nombre">Samuel Osei</h3>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Raúl Ortega">
-          <h3>Raúl Ortega</h3>
-          <p>Centrocampista</p>
-          <p>Dorsal 10</p>
-        </article>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/Jugador12.png" alt="Eric Navarro, dorsal 11">
+                    </div>
+                    <div class="jugador-datos">
+                        <span class="jugador-dorsal">11</span>
+                        <h3 class="jugador-nombre">Eric Navarro</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Oriol Serra">
-          <h3>Oriol Serra</h3>
-          <p>Centrocampista</p>
-          <p>Dorsal 14</p>
-        </article>
+        <section class="plantilla-linea" aria-labelledby="titulo-tecnicos">
+            <div class="linea-info">
+                <h2 id="titulo-tecnicos">Cuerpo técnico</h2>
+                <p>2 técnicos</p>
+            </div>
+            <div class="linea-grid">
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/Entrenador1.png" alt="Javier Montesinos, primer entrenador">
+                    </div>
+                    <div class="jugador-datos-tecnico">
+                        <h3 class="jugador-nombre">Javier Montesinos</h3>
+                        <p class="tecnico-rol">Primer entrenador</p>
+                    </div>
+                </article>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Eric Bosch">
-          <h3>Eric Bosch</h3>
-          <p>Centrocampista</p>
-          <p>Dorsal 18</p>
-        </article>
-      </div>
-    </section>
+                <article class="jugador-tarjeta">
+                    <div class="jugador-foto">
+                        <img src="../img/jugadores/Entrenador2.png" alt="Sergio Valero, segundo entrenador">
+                    </div>
+                    <div class="jugador-datos-tecnico">
+                        <h3 class="jugador-nombre">Sergio Valero</h3>
+                        <p class="tecnico-rol">Segundo entrenador</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+        </div>
+    </main>
 
-    <section>
-      <h2>Delanteros</h2>
-      <div>
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Lluc Prat">
-          <h3>Lluc Prat</h3>
-          <p>Delantero</p>
-          <p>Dorsal 7</p>
-        </article>
+    <footer id="piePagina">
+        <div class="pie-contenido">
+            <div class="pie-identidad">
+                <a href="../index.html" class="pie-marca">
+                    <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="">
+                    <span>BYTE CITY FC</span>
+                </a>
+                <p>Fútbol con código en las venas.</p>
+                <p>Ciudad Byte · Temporada 2026/2027</p>
+            </div>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Joel Martín">
-          <h3>Joel Martín</h3>
-          <p>Delantero</p>
-          <p>Dorsal 9</p>
-        </article>
+            <nav class="pie-navegacion" aria-label="Navegación del pie">
+                <h2>Secciones</h2>
+                <a href="../index.html">Inicio</a>
+                <a href="../pages/club.html">Club</a>
+                <a href="../pages/equipo.html">Equipo</a>
+                <a href="../pages/partidos.html">Partidos</a>
+                <a href="../pages/actualidad.html">Actualidad</a>
+            </nav>
+        </div>
 
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Aleix Torres">
-          <h3>Aleix Torres</h3>
-          <p>Delantero</p>
-          <p>Dorsal 11</p>
-        </article>
-
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto de Xavi Ibáñez">
-          <h3>Xavi Ibáñez</h3>
-          <p>Delantero</p>
-          <p>Dorsal 21</p>
-        </article>
-      </div>
-    </section>
-
-    <section>
-      <h2>Cuerpo técnico</h2>
-      <div>
-
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto del primer entrenador">
-          <h3>Nombre Apellido</h3>
-          <p>Primer entrenador</p>
-          <p>Trayectoria: (escribe aquí su carrera).</p>
-          <p>Rol: toma las decisiones del once, el sistema y los cambios.</p>
-        </article>
-
-        <article>
-          <img width="120" src="../img/escudo/Escudo-Sin-Fondo.png" alt="Foto del segundo entrenador">
-          <h3>Nombre Apellido</h3>
-          <p>Segundo entrenador</p>
-          <p>Funciones: prepara la táctica, analiza al rival y ayuda al primer entrenador.</p>
-        </article>
-
-      </div>
-    </section>
-
-  </main>
+        <div class="pie-final">
+            <p>&copy; 2026 Byte City FC</p>
+        </div>
+    </footer>
 
 </body>
 </html>

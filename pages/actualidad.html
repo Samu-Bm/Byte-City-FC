@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Actualidad - Byte City FC</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../img/escudo/Escudo-Sin-Fondo.png">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/actualidad.css">
 </head>
 <body>
 
     <header id="menuNavegacion">
-        <div class="navbar-principal">
+        <nav class="navbar-principal" aria-label="Menú principal">
             <a class="navbar-escudo" href="../index.html" aria-label="Ir al inicio">
                 <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
             </a>
@@ -18,198 +20,106 @@
                 <li><a href="../pages/equipo.html">Equipo</a></li>
                 <li><a href="../pages/partidos.html">Partidos</a></li>
                 <li><a href="../pages/nuestra-piel.html">Nuestra piel</a></li>
-                <li><a href="../pages/actualidad.html">Actualidad</a></li>
+                <li><a href="../pages/actualidad.html" aria-current="page">Actualidad</a></li>
                 <li class="navbar-enlace-socio"><a href="../pages/hazte-socio.html" class="navbar-socio">Hazte socio</a></li>
             </ul>
-        </div>
+        </nav>
     </header>
 
-    <main>
-        <section aria-labelledby="tituloActualidad">
-            <h1 id="tituloActualidad">Actualidad</h1>
-            <p>Noticias, imágenes y novedades de Byte City FC.</p>
-
-            <article id="presentacion-temporada">
-                <header>
-                    <img width="260" src="../img/noticias/Bienvenido%20a%20Byte%20City%20FC%202026_2027.png"
-                         alt="Presentación oficial de Byte City FC para la temporada 2026-2027">
-                    <p>Club</p>
-                    <time datetime="2026-08-28">28 de agosto de 2026</time>
-                    <h2>Bienvenida a la temporada 2026-2027</h2>
-                </header>
-                <p>Byte City FC inicia una nueva temporada con ilusión, una plantilla renovada y el objetivo de seguir creciendo dentro de la Liga Digital.</p>
-                <a href="#noticia-temporada">Leer noticia completa</a>
+    <main class="actualidad">
+        <h1>Actualidad</h1>
+        <div class="noticias">
+            <article id="noticia-mercado">
+                <img src="../img/noticias/7356929d-196f-4581-8bc6-d90e822b0795.png" alt="Montaje ficticio de Lamine Yamal con la camiseta del Byte City FC">
+                <div>
+                    <time datetime="2026-12-03">3 de diciembre de 2026</time>
+                    <h2>Así se imagina la afición a Lamine Yamal de verde</h2>
+                    <p>¿A quién te gustaría ver en el Bit Arena? A un mes del mercado de invierno, abrimos la galería de fichajes soñados con un montaje del extremo junto al escudo del club.</p>
+                    <p>La portada es ficticia. La frase del cartel forma parte del montaje y no es una declaración del jugador.</p>
+                </div>
             </article>
-
-            <article>
-                <header>
-                    <img width="260" src="../img/noticias/Presentación%20de%20la%20camiseta%20del%20Byte%20City%20FC.png"
-                         alt="Nueva equipación presentada por Byte City FC">
-                    <p>Equipación</p>
-                    <time datetime="2026-09-12">12 de septiembre de 2026</time>
-                    <h2>Presentada la nueva equipación oficial</h2>
-                </header>
-                <p>El club ha mostrado su primera equipación de la temporada, inspirada en la unión entre el mundo tecnológico y la tradición futbolística.</p>
-                <a href="#noticia-equipacion">Leer noticia completa</a>
+            <article id="noticia-cartel">
+                <img loading="lazy" src="../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg" alt="Versión anterior del cartel del 13 de diciembre con un jugador en la grada">
+                <div>
+                    <time datetime="2026-12-12">12 de diciembre de 2026</time>
+                    <h2>Corrección del horario del partido ante el RedStorm FC</h2>
+                    <p>El encuentro del domingo 13 de diciembre se disputará a las <strong>16:30</strong> en el Bit Arena y corresponde a la jornada 12.</p>
+                    <p>El cartel que acompaña a este aviso indicaba por error las 13:30 y la jornada 16. Pedimos disculpas a los aficionados que ya habían organizado su desplazamiento.</p>
+                </div>
             </article>
-
-            <article>
-                <header>
-                    <img width="260" src="../img/noticias/Comparativa%20futbolística_%20Real%20Madrid%20y%20ByteCity%20FC.png"
-                         alt="Comparativa gráfica entre Real Madrid y Byte City FC">
-                    <p>Historia</p>
-                    <time datetime="2026-10-05">5 de octubre de 2026</time>
-                    <h2>Byte City FC analiza una gran referencia del fútbol</h2>
-                </header>
-                <p>Analizamos los puntos en común y las diferencias entre el proyecto de Byte City FC y una de las instituciones más reconocidas del fútbol mundial.</p>
-                <a href="#noticia-comparativa">Leer noticia completa</a>
-            </article>
-
-            <article>
-                <header>
-                    <img width="260" src="../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg"
-                         alt="Instantes de una jornada reciente de Byte City FC">
-                    <p>Partidos</p>
-                    <time datetime="2026-11-16">16 de noviembre de 2026</time>
-                    <h2>Victoria y clave en el último encuentro</h2>
-                </header>
-                <p>La victoria frente a RedStorm FC permitió al equipo sumar tres puntos y mantener el ritmo competitivo de las jornadas anteriores.</p>
-                <a href="#noticia-jornada">Leer noticia completa</a>
-            </article>
-
-            <article>
-                <header>
-                    <img width="260" src="../img/noticias/Gemini_Generated_Image_uucoqruucoqruuco.jpg"
-                         alt="Aficionados reunidos en el estadio de Byte City FC">
-                    <p>Afición</p>
-                    <time datetime="2026-11-18">18 de noviembre de 2026</time>
-                    <h2>La afición llena de energía el Bit Arena</h2>
-                </header>
-                <p>Los socios y seguidores de Byte City FC continúan convirtiendo cada partido en casa en una cita colectiva con identidad propia.</p>
-                <a href="#noticia-aficion">Leer noticia completa</a>
-            </article>
-        </section>
-
-        <section aria-labelledby="tituloNoticiasCompletas">
-            <h2 id="tituloNoticiasCompletas">Noticias completas</h2>
-
-            <article id="noticia-temporada">
-                <header>
-                    <p>Club</p>
-                    <time datetime="2026-08-28">28 de agosto de 2026</time>
-                    <h3>Un inicio ambicioso para la temporada 2026-2027</h3>
-                </header>
-
-                <figure>
-                    <img width="230" src="../img/noticias/Bienvenido%20a%20Byte%20City%20FC%202026_2027.png"
-                         alt="Cartel de bienvenida a la temporada 2026-2027">
-                    <figcaption>Byte City FC da la bienvenida a su nueva temporada.</figcaption>
-                </figure>
-
-                <p>La nueva temporada arranca con el objetivo de consolidar la identidad del club y competir al máximo nivel en la Liga Digital. El cuerpo técnico ha preparado una pretemporada basada en el trabajo colectivo, la intensidad y la incorporación de nuevos perfiles.</p>
-
-                <h4>Una plantilla preparada</h4>
-                <p>Los jugadores han completado varios entrenamientos de adaptación al sistema de juego. La dirección deportiva considera que el equilibrio entre juventud y experiencia será una de las claves del proyecto.</p>
-
-                <blockquote>
-                    <p>«Queremos que cada partido represente nuestra forma de entender el fútbol: trabajo, creatividad y unión.»</p>
-                </blockquote>
-
-                <a href="#presentacion-temporada">Volver al listado</a>
-            </article>
-
-            <article id="noticia-equipacion">
-                <header>
-                    <p>Equipación</p>
-                    <time datetime="2026-09-12">12 de septiembre de 2026</time>
-                    <h3>La nueva equipación combina tecnología y tradición</h3>
-                </header>
-
-                <figure>
-                    <img width="230" src="../img/noticias/presentacion-equipacion.jpg"
-                         alt="Presentación de la equipación de Byte City FC">
-                    <figcaption>Detalle de la nueva equipación oficial.</figcaption>
-                </figure>
-
-                <p>La primera equipación incorpora los colores oficiales del club y un diseño inspirado en circuitos digitales. La pieza mantiene líneas deportivas limpias y representa el lema del equipo: <strong>Play, Code, Win</strong>.</p>
-
-                <h4>Disponible en tienda</h4>
-                <p>Los socios podrán adquirir la equipación en <a href="nuestra-piel.html">Nuestra piel</a>, la tienda oficial del club.</p>
-
-                <a href="#presentacion-temporada">Volver al listado</a>
-            </article>
-
-            <article id="noticia-comparativa">
-                <header>
-                    <p>Historia</p>
-                    <time datetime="2026-10-05">5 de octubre de 2026</time>
-                    <h3>Dos modelos unidos por la pasión por el fútbol</h3>
-                </header>
-
-                <figure>
-                    <img width="230" src="../img/noticias/Comparativa%20futbolística_%20Real%20Madrid%20y%20ByteCity%20FC.png"
-                         alt="Comparación visual entre Real Madrid y Byte City FC">
-                    <figcaption>Comparativa de estilos y valores futbolísticos.</figcaption>
-                </figure>
-
-                <p>Esta iniciativa permite comparar dos proyectos muy distintos: una institución histórica y consolidada con un club ficticio nacido en el entorno educativo y tecnológico. Aunque sus dimensiones no sean comparables, ambos comparten la importancia del trabajo en equipo y la pertenencia de sus aficiones.</p>
-
-                <h4>Aprender observando</h4>
-                <p>El análisis ayuda a identificar aspectos organizativos, deportivos y culturales que Byte City FC puede estudiar para seguir desarrollándose.</p>
-
-                <a href="#presentacion-temporada">Volver al listado</a>
-            </article>
-
             <article id="noticia-jornada">
-                <header>
-                    <p>Partidos</p>
-                    <time datetime="2026-11-16">16 de noviembre de 2026</time>
-                    <h3>Byte City FC se impuso con autoridad</h3>
-                </header>
-
-                <figure>
-                    <img width="230" src="../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg"
-                         alt="Escena del partido celebrado en el Bit Arena">
-                    <figcaption>El equipo celebra la victoria en su estadio.</figcaption>
-                </figure>
-
-                <p>El marcador reflejó el buen rendimiento colectivo de Byte City FC ante RedStorm FC. El equipo controló el ritmo, aprovechó sus ocasiones y mantuvo una defensa segura durante los noventa minutos.</p>
-
-                <h4>Próximo objetivo</h4>
-                <p>El siguiente partido llega tras una semana de preparación intensa. Toda la plantilla quiere seguir sumando y afrontar el calendario con confianza.</p>
-
-                <a href="partidos.html">Consultar todos los resultados</a>
+                <img loading="lazy" src="../img/noticias/Gemini_Generated_Image_uucoqruucoqruuco.jpg" alt="Disputa del balón y marcador final de 1–0 a favor del Byte City">
+                <div>
+                    <time datetime="2026-10-18">18 de octubre de 2026</time>
+                    <h2>Un gol y una parada en el descuento dan los tres puntos al Byte City</h2>
+                    <p>El Byte City se impuso por 1–0 en la quinta jornada. El gol llegó tras el descanso, cuando un centro raso desde la derecha encontró rematador en el segundo palo.</p>
+                    <p>La última ocasión fue para los visitantes. Tras un córner y dos rechaces en el área, el portero local desvió junto al poste el disparo que pudo costar el empate.</p>
+                </div>
             </article>
-
-            <article id="noticia-aficion">
-                <header>
-                    <p>Afición</p>
-                    <time datetime="2026-11-18">18 de noviembre de 2026</time>
-                    <h3>La energía de la grada impulsa al equipo</h3>
-                </header>
-
-                <figure>
-                    <img width="230" src="../img/noticias/Gemini_Generated_Image_uucoqruucoqruuco.jpg"
-                         alt="Afición de Byte City FC animando en el estadio">
-                    <figcaption>La afición acompaña al equipo en el Bit Arena.</figcaption>
-                </figure>
-
-                <p>Los cánticos y el apoyo incondicional de la afición han acompañado al equipo durante toda la temporada. Los socios consideran el estadio un lugar de encuentro donde compartir la pasión por el fútbol y la identidad de Byte City.</p>
-
-                <h4>Comunidad y club</h4>
-                <p>Las peñas organizan desplazamientos, reuniones y actividades que hacen crecer la comunidad alrededor del equipo.</p>
-
-                <a href="club.html#aficion">Conocer a la afición</a>
+            <article id="noticia-comparativa">
+                <img loading="lazy" src="../img/noticias/Comparativa%20futbolística_%20Real%20Madrid%20y%20ByteCity%20FC.png" alt="Infografía del Real Madrid de 2011/12 y el Byte City de 2026/27">
+                <div>
+                    <time datetime="2026-10-05">5 de octubre de 2026</time>
+                    <h2>Doce goles en tres jornadas para abrir la Liga</h2>
+                    <p>El Byte City ha ganado sus tres primeros partidos y promedia cuatro goles por encuentro. ¿Qué supondría mantener ese ritmo durante todo el curso?</p>
+                    <p>La gráfica toma como referencia al Real Madrid de la Liga 2011/12, con 3,18 goles por partido. La diferencia está en la duración de la racha. El Madrid sostuvo su media durante 38 jornadas y el Byte City apenas ha jugado tres.</p>
+                </div>
             </article>
-        </section>
+            <article id="noticia-equipacion">
+                <img loading="lazy" src="../img/noticias/presentacion-equipacion.jpg" alt="Camiseta verde de la primera equipación expuesta en una silla">
+                <div>
+                    <time datetime="2026-09-12">12 de septiembre de 2026</time>
+                    <h2>La camiseta verde lima llega a la tienda del club</h2>
+                    <p>El Byte City ha presentado la primera equipación de la temporada 2026/27. El cuello y los puños negros enmarcan el dibujo geométrico del frontal, con el escudo sobre el pecho izquierdo.</p>
+                    <p>El conjunto se completa con pantalón negro y medias verdes. La primera equipación ya figura en el catálogo oficial por 59,99 €.</p>
+                    <a href="nuestra-piel.html#tituloGaleria">Ver las tres equipaciones →</a>
+                </div>
+            </article>
+            <article id="noticia-rivas">
+                <img loading="lazy" src="../img/noticias/Presentación%20de%20la%20camiseta%20del%20Byte%20City%20FC.png" alt="Mateo Rivas muestra una camiseta con su apellido y el año 2031">
+                <div>
+                    <time datetime="2026-09-01">1 de septiembre de 2026</time>
+                    <h2>Mateo Rivas firma hasta 2031</h2>
+                    <p>El Byte City FC y Mateo Rivas han cerrado un acuerdo para las próximas cinco temporadas. El jugador posó tras la firma con una camiseta que llevaba impreso el año en que termina su contrato.</p>
+                    <p>Rivas se incorporará mañana al trabajo del grupo. Su primera sesión incluirá ejercicios con balón y un partido en espacio reducido.</p>
+                </div>
+            </article>
+            <article id="noticia-temporada">
+                <img loading="lazy" src="../img/noticias/Bienvenido%20a%20Byte%20City%20FC%202026_2027.png" alt="Cartel de bienvenida de David Navarro con la camiseta blanca del club">
+                <div id="presentacion-temporada">
+                    <time datetime="2026-08-28">28 de agosto de 2026</time>
+                    <h2>David Navarro se incorpora a la pretemporada del Byte City</h2>
+                    <p>David Navarro ha conocido esta mañana a sus compañeros antes de saltar al campo para su primer entrenamiento. El cuerpo técnico ha dedicado la sesión a ensayar la salida de balón ante la presión rival.</p>
+                    <p>Para su presentación, Navarro ha elegido la tercera camiseta, de color blanco. El club ha reunido las primeras imágenes del jugador en el cartel de bienvenida de la temporada 2026/27.</p>
+                </div>
+            </article>
+        </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Byte City FC · Club ficticio creado con fines educativos</p>
-        <p>
-            <a href="contacto.html">Contacto</a> ·
-            <a href="legal.html">Aviso legal</a>
-        </p>
+    <footer id="piePagina">
+        <div class="pie-contenido">
+            <div class="pie-identidad">
+                <a href="../index.html" class="pie-marca">
+                    <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="">
+                    <span>BYTE CITY FC</span>
+                </a>
+                <p>Fútbol con código en las venas.</p>
+                <p>Ciudad Byte · Temporada 2026/2027</p>
+            </div>
+
+            <nav class="pie-navegacion" aria-label="Navegación del pie">
+                <h2>Secciones</h2>
+                <a href="../index.html">Inicio</a>
+                <a href="../pages/club.html">Club</a>
+                <a href="../pages/equipo.html">Equipo</a>
+                <a href="../pages/partidos.html">Partidos</a>
+                <a href="../pages/actualidad.html">Actualidad</a>
+            </nav>
+        </div>
+
+        <div class="pie-final">
+            <p>&copy; 2026 Byte City FC</p>
+        </div>
     </footer>
 
 </body>

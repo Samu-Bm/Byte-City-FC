@@ -1,81 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=DM+Serif+Display&display=swap");
-
-html {
-    font-family: "Manrope", "Trebuchet MS", sans-serif;
-}
-
-body {
-    margin: 0;
-    background-color: #080F0E;
-    background-image: url("img/fondo web.svg");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    background-attachment: fixed;
-    color: #F5F7F5;
-}
-
-#menuNavegacion {
-    position: sticky;
-    top: 0;
-    z-index: 1;
-    width: 100%;
-    background-color: #080F0E;
-    color: #F5F7F5;
-}
-
-.navbar-principal {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    min-height: 76px;
-    max-width: 1440px;
-    margin: 0 auto;
-    padding: 0 24px;
-    box-sizing: border-box;
-}
-
-.navbar-escudo img {
-    display: block;
-    width: 56px;
-}
-
-.navbar-lista {
-    display: flex;
-    flex: 1;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 18px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.navbar-lista a {
-    display: block;
-    color: #B6FF00;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-size: 12px;
-    font-weight: 800;
-}
-
-.navbar-lista a:hover,
-.navbar-lista a[aria-current="page"] {
-    color: #F5F7F5;
-}
-
-.navbar-enlace-socio {
-    margin-left: auto;
-}
-
-.navbar-socio {
-    padding: 9px 12px;
-    border: 1px solid #B6FF00;
-    text-align: center;
-}
-
 #seccionPrincipal {
     position: relative;
     height: 650px;
@@ -83,8 +5,8 @@ body {
     padding: 180px 100px;
     background:
         linear-gradient(90deg, #080F0E 0%, rgba(8, 15, 14, 0.94) 34%, rgba(8, 15, 14, 0.36) 68%, rgba(8, 15, 14, 0.18) 100%),
-        url("img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right 28% no-repeat;
-    background-size:cover;
+        url("../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right 28% no-repeat;
+    background-size: cover;
 }
 
 .hero-contenido {
@@ -372,17 +294,6 @@ body {
     transform: scale(1.15);
 }
 
-.estadio-mapa address {
-    position: absolute;
-    right: 12px;
-    bottom: 12px;
-    padding: 8px;
-    background-color: #080F0E;
-    color: #F5F7F5;
-    font-size: 11px;
-    font-style: normal;
-}
-
 .quienes-datos {
     display: flex;
     justify-content: space-between;
@@ -490,103 +401,13 @@ body {
     text-decoration: underline;
 }
 
-#piePagina {
-    margin-top: 80px;
-    background-color: #080F0E;
-    border-top: 1px solid #252B2A;
-    color: #F5F7F5;
-}
-
-.pie-contenido {
-    display: flex;
-    width: 90%;
-    margin: 0 auto;
-    padding: 50px 0 40px;
-}
-
-.pie-identidad {
-    width: 55%;
-    box-sizing: border-box;
-    padding-right: 40px;
-}
-
-.pie-navegacion {
-    width: 45%;
-}
-
-
-.pie-marca {
-    display: block;
-    margin-bottom: 18px;
-    color: #F5F7F5;
-    text-decoration: none;
-    font-size: 23px;
-    font-weight: 800;
-}
-
-.pie-marca img {
-    width: 38px;
-    height: 38px;
-    margin-right: 10px;
-    vertical-align: middle;
-}
-
-.pie-identidad p {
-    color: #A9B0AE;
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-.pie-navegacion h2 {
-    margin: 0 0 18px;
-    color: #F5F7F5;
-    font-size: 14px;
-    text-transform: uppercase;
-}
-
-.pie-navegacion a {
-    float: left;
-    display: block;
-    width: 50%;
-    margin-bottom: 10px;
-    color: #A9B0AE;
-    text-decoration: none;
-    font-size: 13px;
-}
-
-.pie-navegacion a:hover,
-.pie-final a:hover {
-    color: #B6FF00;
-}
-
-
-.pie-final {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    padding: 20px 5%;
-    border-top: 1px solid #252B2A;
-}
-
-.pie-final p {
-    margin: 8px 0;
-    color: #A9B0AE;
-    font-size: 12px;
-}
-
-.pie-final p:last-child a {
-    margin-left: 18px;
-    color: #A9B0AE;
-    text-decoration: none;
-}
-
 @media (max-width: 1100px) {
     #seccionPrincipal {
         height: auto;
         padding: 240px 24px 40px;
         background:
             linear-gradient(180deg, rgba(8, 15, 14, 0.12), rgba(8, 15, 14, 0.52), #080F0E),
-            url("img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right top no-repeat;
+            url("../img/noticias/Gemini_Generated_Image_i8qjgdi8qjgdi8qj.jpg") right top no-repeat;
         background-size: cover;
     }
 
@@ -617,37 +438,7 @@ body {
     }
 
     .galeria-publicaciones a {
-        width: 49%;
-    }
-
-    #menuNavegacion {
-        position: static;
-    }
-
-    .navbar-principal {
-        padding: 8px 12px;
-        gap: 12px;
-        border-bottom: 1px solid #252B2A;
-    }
-
-    .navbar-escudo img {
-        width: 42px;
-    }
-
-    .navbar-lista {
-        gap: 4px 12px;
-    }
-
-    .navbar-lista a {
-        padding: 7px 0;
-    }
-
-    .navbar-enlace-socio {
-        margin-left: 0;
-    }
-
-    .navbar-lista .navbar-socio {
-        padding: 5px 8px;
+        width: 100%;
     }
 
     #seccionQuienesSomos {
@@ -683,10 +474,6 @@ body {
         width: 100%;
         min-height: auto;
         padding: 20px;
-    }
-
-    .galeria-publicaciones a {
-        width: 100%;
     }
 
     #seccionPrincipal {
@@ -762,30 +549,5 @@ body {
 
     .estadio-mapa {
         min-height: 190px;
-    }
-
-    #piePagina {
-        margin-top: 50px;
-    }
-
-    .pie-contenido,
-    .pie-final {
-        flex-direction: column;
-    }
-
-    .pie-identidad,
-    .pie-navegacion {
-        width: 100%;
-        margin-bottom: 30px;
-        padding-right: 0;
-    }
-
-    .pie-navegacion a {
-        float: none;
-        width: 100%;
-    }
-
-    .pie-final p:last-child a {
-        margin: 0 18px 0 0;
     }
 }

@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hazte socio | Cuotas de temporada</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../img/escudo/Escudo-Sin-Fondo.png">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/hazte-socio.css">
 </head>
 
 <body>
     <header id="menuNavegacion">
-        <div class="navbar-principal">
+        <nav class="navbar-principal" aria-label="Menú principal">
             <a class="navbar-escudo" href="../index.html" aria-label="Ir al inicio">
                 <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo de Byte City FC">
             </a>
@@ -19,49 +21,83 @@
                 <li><a href="../pages/partidos.html">Partidos</a></li>
                 <li><a href="../pages/nuestra-piel.html">Nuestra piel</a></li>
                 <li><a href="../pages/actualidad.html">Actualidad</a></li>
-                <li class="navbar-enlace-socio"><a href="../pages/hazte-socio.html" class="navbar-socio">Hazte socio</a></li>
+                <li class="navbar-enlace-socio"><a href="../pages/hazte-socio.html" class="navbar-socio" aria-current="page">Hazte socio</a></li>
             </ul>
-        </div>
+        </nav>
     </header>
 
     <main>
         <section id="cuotas" aria-labelledby="titulo-cuotas">
-            <h2 id="titulo-cuotas">Cuotas de socio</h2>
-
-            <div>
-                <article>
-                    <h3>Socio Básico</h3>
-                    <p><strong>30 €</strong> por temporada</p>
+            <p class="temporada">Temporada 2026/27</p>
+            <h1 id="titulo-cuotas">Hazte socio</h1>
+            <div class="planes">
+                <div class="plan">
+                    <h2>Plan <span>Bit</span></h2>
+                    <p class="curso">Temporada 26/27</p>
+                    <p class="lema">Lleva al Byte City contigo estés donde estés.</p>
+                    <p class="precio">30<small> €</small></p>
+                    <h3>Ventajas del plan</h3>
                     <ul>
-                        <li>Carné digital de socio.</li>
-                        <li>5 % de descuento en la tienda oficial.</li>
-                        <li>Compra anticipada de entradas.</li>
+                        <li><b>✓</b> Carné digital de socio</li>
+                        <li><b>5 %</b> de descuento en la tienda oficial</li>
+                        <li><b>✓</b> Acceso a la preventa de entradas</li>
+                        <li><b>×</b> Entradas no incluidas</li>
                     </ul>
-                </article>
-
-                <article>
-                    <h3>Socio Plus</h3>
-                    <p><strong>65 €</strong> por temporada</p>
+                </div>
+                <div class="plan">
+                    <h2>Plan <span>Byte</span></h2>
+                    <p class="curso">Temporada 26/27</p>
+                    <p class="lema">Elige un partido y vívelo en el Bit Arena.</p>
+                    <p class="precio">65<small> €</small></p>
+                    <h3>Ventajas del plan</h3>
                     <ul>
-                        <li>Carné digital de socio.</li>
-                        <li>10 % de descuento en la tienda oficial.</li>
-                        <li>Compra anticipada de entradas.</li>
-                        <li>Una entrada para un partido de liga en casa.</li>
+                        <li><b>✓</b> Carné digital de socio</li>
+                        <li><b>10 %</b> de descuento en la tienda oficial</li>
+                        <li><b>✓</b> Acceso a la preventa de entradas</li>
+                        <li><b>✓</b> Una entrada para un partido de liga en casa</li>
                     </ul>
-                </article>
-
-                <article>
-                    <h3>Socio Abonado</h3>
-                    <p><strong>120 €</strong> por temporada</p>
+                </div>
+                <div class="plan">
+                    <h2>Plan <span>Élite</span></h2>
+                    <p class="curso">Temporada 26/27</p>
+                    <p class="lema">Tu sitio en la grada durante toda la liga.</p>
+                    <p class="precio">120<small> €</small></p>
+                    <h3>Ventajas del plan</h3>
                     <ul>
-                        <li>Carné digital de socio.</li>
-                        <li>15 % de descuento en la tienda oficial.</li>
-                        <li>Entrada a todos los partidos de liga en casa.</li>
-                        <li>Bufanda oficial del club.</li>
+                        <li><b>✓</b> Carné digital de socio</li>
+                        <li><b>15 %</b> de descuento en la tienda oficial</li>
+                        <li><b>✓</b> Bufanda oficial del club</li>
+                        <li><b>✓</b> Acceso a todos los partidos de liga en casa</li>
                     </ul>
-                </article>
+                </div>
             </div>
         </section>
     </main>
+
+    <footer id="piePagina">
+        <div class="pie-contenido">
+            <div class="pie-identidad">
+                <a href="../index.html" class="pie-marca">
+                    <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="">
+                    <span>BYTE CITY FC</span>
+                </a>
+                <p>Fútbol con código en las venas.</p>
+                <p>Ciudad Byte · Temporada 2026/2027</p>
+            </div>
+
+            <nav class="pie-navegacion" aria-label="Navegación del pie">
+                <h2>Secciones</h2>
+                <a href="../index.html">Inicio</a>
+                <a href="../pages/club.html">Club</a>
+                <a href="../pages/equipo.html">Equipo</a>
+                <a href="../pages/partidos.html">Partidos</a>
+                <a href="../pages/actualidad.html">Actualidad</a>
+            </nav>
+        </div>
+
+        <div class="pie-final">
+            <p>&copy; 2026 Byte City FC</p>
+        </div>
+    </footer>
 </body>
 </html>

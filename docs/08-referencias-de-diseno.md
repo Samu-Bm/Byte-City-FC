@@ -13,8 +13,7 @@ Referencia visual propuesta: **Rōnin FC** — [roninfc.digital](https://roninfc
 | «Quiénes somos» con Historia, Estadio y Equipo | Implementado parcialmente con artículos de Historia y Estadio; bloque Equipo y página `club.html` pendientes | `html/index.html` |
 | Tres tarjetas de datos (entrenador, competición, temporada) | Pendientes de implementar | `html/index.html` |
 | Menú corto con «Club» desplegable | Enlaces de navegación y submenú definidos en HTML; el comportamiento visual desplegable requiere CSS | `html/index.html` |
-| Pie con navegación, redes, texto legal y créditos | Pie implementado con enlaces a Aviso legal y Contacto; redes y boletín pendientes | `html/index.html` |
-| Aviso legal como página aparte | Enlace presente; la página aún no está creada | `legal.html` (pendiente) |
+| Pie con navegación, redes y créditos | Pie implementado; redes y boletín pendientes | `html/index.html` |
 | Fondo negro, estética minimalista y detalle en japonés | Paleta negro y verde lima propuesta; aún no hay CSS que la aplique | `css/base.css` (pendiente) |
 
 ## Qué no se copia

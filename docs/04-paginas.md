@@ -1,6 +1,6 @@
 # 📄 Páginas y contenidos
 
-Propuesta de contenido para las **14 páginas previstas** del sitio. La portada `html/index.html` ya está implementada parcialmente. Las otras 13 páginas todavía no existen.
+Propuesta de contenido para las **12 páginas previstas** del sitio. La portada `html/index.html` ya está implementada parcialmente. Las otras 11 páginas todavía no existen.
 
 ## Estado de la portada implementada
 
@@ -10,7 +10,7 @@ La página existente incluye:
 - Portada con escudo, lema «Play - code..» y enlaces a Partidos y Equipo.
 - Próximo partido de Liga Digital entre Byte City FC y Code United FC, con hora y escudos.
 - Sección «Quiénes somos» con historia y estadio; la ubicación se presenta en un `<aside>`.
-- Pie de página con aviso legal y contacto.
+- Pie de página.
 
 El calendario, la fecha y el estadio del próximo encuentro no aparecen todavía en la página. Los enlaces a páginas interiores apuntan a destinos aún no implementados.
 
@@ -28,15 +28,13 @@ El calendario, la fecha y el estadio del próximo encuentro no aparecen todavía
 | 10 | Noticia | `noticia.html` |
 | 11 | Hazte socio | `hazte-socio.html` |
 | 12 | Gracias | `gracias.html` |
-| 13 | Contacto | `contacto.html` |
-| 14 | Aviso legal | `legal.html` |
 
 ---
 
 > **Estructura común prevista para las páginas**
 > - `<header>` con el logo y `<nav>` con el menú principal (con **Club** como submenú desplegable y **Hazte socio** como botón destacado).
 > - `<main>` con el contenido único de la página.
-> - `<footer>` con: contacto, enlaces de interés, redes sociales ficticias, datos del club, enlace al [aviso legal](#️-aviso-legal--legalhtml) y **formulario de boletín** (email + casilla de consentimiento + botón).
+> - `<footer>` con: enlaces de interés, redes sociales ficticias, datos del club y **formulario de boletín** (email + casilla de consentimiento + botón).
 > - Un solo `<h1>` por página; después `<h2>` y `<h3>` sin saltarse niveles.
 
 ---
@@ -223,30 +221,6 @@ Página para hacerse socio de Byte City y suscribirse a las novedades.
 ## ✅ Gracias — `gracias.html`
 
 Página de confirmación tras enviar la inscripción: mensaje de bienvenida, resumen de los siguientes pasos y enlaces de vuelta al inicio y a la tienda.
-
----
-
-## ✉️ Contacto — `contacto.html`
-
-| Bloque | Contenido |
-|---|---|
-| Datos del club | Dirección, teléfono, email, horario (`<address>`) |
-| Ubicación | Imagen del mapa del estadio |
-| **Formulario de contacto** (ver [Formularios](05-formularios.md)) | Nombre (`text`), email (`email`), teléfono (`tel`), asunto (`select`: Socios, Tienda, Prensa, Otros), mensaje (`textarea`), aceptación de privacidad (`checkbox`), botón de envío |
-| Redes sociales | Enlaces a los perfiles ficticios |
-
-## ⚖️ Aviso legal — `legal.html`
-
-Página sencilla, enlazada desde el pie de todas las páginas.
-
-| Bloque | Etiqueta | Contenido |
-|---|---|---|
-| Naturaleza del sitio | `<section>` | Aclarar que Byte City es un club ficticio y que la web es un proyecto educativo |
-| Propiedad de contenidos | `<section>` | Origen de las imágenes y textos, y créditos de las fuentes utilizadas |
-| Privacidad | `<section>` | Qué se hace con los datos de los formularios (en este proyecto no se almacenan) |
-| Créditos | `<section>` | Autor del proyecto, módulo y ciclo formativo |
-
-**Encabezados:** `h1` Aviso legal → `h2` por cada bloque.
 
 ---
 

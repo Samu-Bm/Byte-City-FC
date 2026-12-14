@@ -1,6 +1,6 @@
 # 📝 Formularios
 
-Se proponen **cuatro formularios** para futuras páginas. Ninguno está implementado: la portada actual no contiene formularios y las páginas previstas para alojarlos aún no existen. Las siguientes tablas son especificaciones, no una descripción de formularios funcionales.
+Se proponen **tres formularios** para futuras páginas. Ninguno está implementado: la portada actual no contiene formularios y las páginas previstas para alojarlos aún no existen. Las siguientes tablas son especificaciones, no una descripción de formularios funcionales.
 
 Cuando se implementen, todos deberán cumplir estas reglas:
 
@@ -14,7 +14,6 @@ Cuando se implementen, todos deberán cumplir estas reglas:
 | Formulario | Página | Objetivo |
 |---|---|---|
 | Inscripción de socio | `hazte-socio.html` | Hacerse socio |
-| Contacto | `contacto.html` | Consultas al club |
 | Pedido simulado | `nuestra-piel.html` | Comprar equipaciones (ficticio) |
 | Boletín | Pie de todas las páginas | Recibir novedades |
 
@@ -41,20 +40,6 @@ Cuando se implementen, todos deberán cumplir estas reglas:
 | — | Enviar solicitud | `<button type="submit">` | — |
 
 > Si en clase se han visto otros tipos de input (`range`, `url`, `color`...), se pueden sustituir o añadir.
-
----
-
-## ✉️ Formulario de contacto
-
-| Campo | Tipo de input | Obligatorio |
-|---|---|:---:|
-| Nombre | `text` | ✅ |
-| Correo electrónico | `email` | ✅ |
-| Teléfono | `tel` | ❌ |
-| Asunto (Socios / Tienda / Prensa / Otros) | `select` | ✅ |
-| Mensaje | `textarea` | ✅ |
-| Acepto la política de privacidad | `checkbox` | ✅ |
-| Enviar mensaje | `<button type="submit">` | — |
 
 ---
 

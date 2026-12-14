@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -6,12 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Partidos - Byte City FC</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="icon" href="../img/escudo/Escudo-Sin-Fondo.png">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/partidos.css">
 </head>
 
 <body>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
     <header id="menuNavegacion">
         <nav class="navbar-principal" aria-label="Menú principal">
             <a class="navbar-escudo" href="../index.html" aria-label="Ir al inicio">
@@ -20,7 +20,7 @@
             <ul class="navbar-lista">
                 <li><a href="../pages/club.html">Club</a></li>
                 <li><a href="../pages/equipo.html">Equipo</a></li>
-                <li><a href="../pages/partidos.html">Partidos</a></li>
+                <li><a href="../pages/partidos.html" aria-current="page">Partidos</a></li>
                 <li><a href="../pages/nuestra-piel.html">Nuestra piel</a></li>
                 <li><a href="../pages/actualidad.html">Actualidad</a></li>
                 <li class="navbar-enlace-socio"><a href="../pages/hazte-socio.html" class="navbar-socio">Hazte socio</a></li>
@@ -28,30 +28,25 @@
         </nav>
     </header>
 
-    <main>
+    <main class="partidos-pagina">
+        <section id="proximos-partidos" aria-labelledby="titulo-partidos">
+            <header class="partidos-cabecera">
+                <p class="partidos-kicker">Liga Digital · Temporada 2026/27</p>
+                <h1 id="titulo-partidos">Próximos partidos</h1>
+                <p class="partidos-subtitulo">Calendario oficial de encuentros del primer equipo.</p>
+            </header>
 
-        <!-- PRÓXIMOS PARTIDOS -->
-        <section id="proximos-partidos">
+            <section class="mes-partidos" aria-labelledby="mes-noviembre">
+                <h2 id="mes-noviembre">Noviembre</h2>
 
-            <h2>◷ Próximos Partidos</h2>
-
-            <!-- NOVIEMBRE -->
-            <section class="mes-partidos">
-
-                <h3>Noviembre</h3>
-
-                <!-- PARTIDO 1 -->
                 <article class="partido">
-
                     <div class="fecha-partido">
                         <time datetime="2026-11-15">15 NOV</time>
                         <span>Jornada 9</span>
                     </div>
 
                     <div class="equipo-local">
-                        <img src="../img/escudo/Escudo-Sin-Fondo.png"
-                             width="50"
-                             alt="Escudo Byte City FC">
+                        <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo Byte City FC">
                         <h3>Byte City FC</h3>
                     </div>
 
@@ -62,25 +57,18 @@
 
                     <div class="equipo-visitante">
                         <h3>Black Panthers</h3>
-                        <img src="../img/escudo/blackpanthers.png"
-                             width="50"
-                             alt="Escudo Black Panthers">
+                        <img src="../img/escudo/blackpanthers.png" alt="Escudo Black Panthers">
                     </div>
-
                 </article>
 
-                <!-- PARTIDO 2 -->
                 <article class="partido">
-
                     <div class="fecha-partido">
                         <time datetime="2026-11-22">22 NOV</time>
                         <span>Jornada 10</span>
                     </div>
 
                     <div class="equipo-local">
-                        <img src="../img/escudo/Escudo-Sin-Fondo.png"
-                             width="50"
-                             alt="Escudo Byte City FC">
+                        <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo Byte City FC">
                         <h3>Byte City FC</h3>
                     </div>
 
@@ -91,32 +79,22 @@
 
                     <div class="equipo-visitante">
                         <h3>Cyber Wolves</h3>
-                        <img src="../img/escudo/wolvesfc.png"
-                             width="50"
-                             alt="Escudo Cyber Wolves">
+                        <img src="../img/escudo/wolvesfc.png" alt="Escudo Cyber Wolves">
                     </div>
-
                 </article>
-
             </section>
 
-            <!-- DICIEMBRE -->
-            <section class="mes-partidos">
+            <section class="mes-partidos" aria-labelledby="mes-diciembre">
+                <h2 id="mes-diciembre">Diciembre</h2>
 
-                <h3>Diciembre</h3>
-
-                <!-- PARTIDO 3 -->
                 <article class="partido">
-
                     <div class="fecha-partido">
                         <time datetime="2026-12-06">06 DIC</time>
                         <span>Jornada 11</span>
                     </div>
 
                     <div class="equipo-local">
-                        <img src="../img/escudo/Escudo-Sin-Fondo.png"
-                             width="50"
-                             alt="Escudo Byte City FC">
+                        <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo Byte City FC">
                         <h3>Byte City FC</h3>
                     </div>
 
@@ -127,25 +105,18 @@
 
                     <div class="equipo-visitante">
                         <h3>Digital Kings</h3>
-                        <img src="../img/escudo/digitalkings.png"
-                             width="50"
-                             alt="Escudo Digital Kings">
+                        <img src="../img/escudo/digitalkings.png" alt="Escudo Digital Kings">
                     </div>
-
                 </article>
 
-                <!-- PARTIDO 4 -->
                 <article class="partido">
-
                     <div class="fecha-partido">
                         <time datetime="2026-12-13">13 DIC</time>
                         <span>Jornada 12</span>
                     </div>
 
                     <div class="equipo-local">
-                        <img src="../img/escudo/Escudo-Sin-Fondo.png"
-                             width="50"
-                             alt="Escudo Byte City FC">
+                        <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo Byte City FC">
                         <h3>Byte City FC</h3>
                     </div>
 
@@ -156,25 +127,18 @@
 
                     <div class="equipo-visitante">
                         <h3>RedStorm FC</h3>
-                        <img src="../img/escudo/redstorm.png"
-                             width="50"
-                             alt="Escudo RedStorm FC">
+                        <img src="../img/escudo/redstorm.png" alt="Escudo RedStorm FC">
                     </div>
-
                 </article>
 
-                <!-- PARTIDO 5 -->
                 <article class="partido">
-
                     <div class="fecha-partido">
                         <time datetime="2026-12-20">20 DIC</time>
                         <span>Jornada 13</span>
                     </div>
 
                     <div class="equipo-local">
-                        <img src="../img/escudo/Escudo-Sin-Fondo.png"
-                             width="50"
-                             alt="Escudo Byte City FC">
+                        <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo Byte City FC">
                         <h3>Byte City FC</h3>
                     </div>
 
@@ -185,32 +149,22 @@
 
                     <div class="equipo-visitante">
                         <h3>Pixel Warriors</h3>
-                        <img src="../img/escudo/pixelwarriors.png"
-                             width="50"
-                             alt="Escudo Pixel Warriors">
+                        <img src="../img/escudo/pixelwarriors.png" alt="Escudo Pixel Warriors">
                     </div>
-
                 </article>
-
             </section>
 
-            <!-- ENERO -->
-            <section class="mes-partidos">
+            <section class="mes-partidos" aria-labelledby="mes-enero">
+                <h2 id="mes-enero">Enero</h2>
 
-                <h3>Enero</h3>
-
-                <!-- PARTIDO 6 -->
                 <article class="partido">
-
                     <div class="fecha-partido">
                         <time datetime="2027-01-10">10 ENE</time>
                         <span>Jornada 14</span>
                     </div>
 
                     <div class="equipo-local">
-                        <img src="../img/escudo/Escudo-Sin-Fondo.png"
-                             width="50"
-                             alt="Escudo Byte City FC">
+                        <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo Byte City FC">
                         <h3>Byte City FC</h3>
                     </div>
 
@@ -221,25 +175,18 @@
 
                     <div class="equipo-visitante">
                         <h3>Code Breakers FC</h3>
-                        <img src="../img/escudo/codebreakers.png"
-                             width="50"
-                             alt="Escudo Code Breakers FC">
+                        <img src="../img/escudo/codebreakers.png" alt="Escudo Code Breakers FC">
                     </div>
-
                 </article>
 
-                <!-- PARTIDO 7 -->
                 <article class="partido">
-
                     <div class="fecha-partido">
                         <time datetime="2027-01-17">17 ENE</time>
                         <span>Jornada 15</span>
                     </div>
 
                     <div class="equipo-local">
-                        <img src="../img/escudo/Escudo-Sin-Fondo.png"
-                             width="50"
-                             alt="Escudo Byte City FC">
+                        <img src="../img/escudo/Escudo-Sin-Fondo.png" alt="Escudo Byte City FC">
                         <h3>Byte City FC</h3>
                     </div>
 
@@ -250,17 +197,11 @@
 
                     <div class="equipo-visitante">
                         <h3>Quantum FC</h3>
-                        <img src="../img/escudo/quantum.png"
-                             width="50"
-                             alt="Escudo Quantum FC">
+                        <img src="../img/escudo/quantum.png" alt="Escudo Quantum FC">
                     </div>
-
                 </article>
-
             </section>
-
         </section>
-
     </main>
 
     <footer id="piePagina">
@@ -285,11 +226,7 @@
         </div>
 
         <div class="pie-final">
-            <p>&copy; 2026 Byte City FC · Proyecto educativo</p>
-            <p>
-                <a href="../pages/legal.html">Aviso legal</a>
-                <a href="../pages/contacto.html">Contacto</a>
-            </p>
+            <p>&copy; 2026 Byte City FC</p>
         </div>
     </footer>
 

@@ -1,0 +1,154 @@
+.plantilla-pagina {
+    width: min(1180px, calc(100% - 48px));
+    margin: 48px auto 0;
+}
+
+.plantilla-contenedor {
+    padding: 40px;
+    border: 1px solid #252B2A;
+    border-radius: 20px;
+    background-color: #080F0E;
+    box-shadow: 0 0 16px rgba(0, 0, 0, 0.6);
+}
+
+.plantilla-cabecera {
+    padding-bottom: 36px;
+    border-bottom: 1px solid #252B2A;
+}
+
+.plantilla-temporada {
+    margin: 0 0 10px;
+    color: #B6FF00;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.plantilla-cabecera h1 {
+    margin: 0;
+    font-size: clamp(54px, 8vw, 96px);
+    line-height: 0.9;
+    text-transform: uppercase;
+}
+
+.plantilla-subtitulo {
+    margin: 18px 0 0;
+    color: #A9B0AE;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.plantilla-linea {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+    padding: 36px 0;
+    border-bottom: 1px solid #252B2A;
+}
+
+.plantilla-linea:last-child {
+    border-bottom: 0;
+}
+
+.linea-info h2 {
+    margin: 0;
+    color: #F5F7F5;
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.linea-info p {
+    margin: 6px 0 0;
+    color: #A9B0AE;
+    font-size: 12px;
+}
+
+.linea-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px 18px;
+}
+
+.jugador-foto {
+    aspect-ratio: 4 / 5;
+    background-color: #FFFFFF;
+    overflow: hidden;
+}
+
+.jugador-foto img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.jugador-datos {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.jugador-dorsal {
+    color: #B6FF00;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.jugador-nombre {
+    margin: 0;
+    color: #F5F7F5;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.jugador-datos-tecnico {
+    margin-top: 10px;
+}
+
+.tecnico-rol {
+    margin: 4px 0 0;
+    color: #B6FF00;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+@media (max-width: 960px) {
+    .plantilla-linea {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .linea-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .plantilla-pagina {
+        width: calc(100% - 32px);
+        margin-top: 28px;
+    }
+
+    .plantilla-contenedor {
+        padding: 24px 18px;
+    }
+
+    .plantilla-cabecera {
+        padding-bottom: 24px;
+    }
+
+    .plantilla-linea {
+        padding: 28px 0;
+    }
+
+    .linea-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 14px;
+    }
+}

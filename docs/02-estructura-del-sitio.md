@@ -13,8 +13,6 @@ flowchart TD
     A --> F[👕 nuestra-piel.html<br>Nuestra piel]
     A --> G[📰 actualidad.html<br>Actualidad]
     A --> H[🎟️ hazte-socio.html<br>Hazte socio]
-    A --> I[✉️ contacto.html<br>Contacto]
-    A --> J[⚖️ legal.html<br>Aviso legal]
 
     B --> B1[#historia]
     B --> B2[#estadio]
@@ -40,8 +38,6 @@ flowchart TD
 | 8 | **Hazte socio** | Botón destacado en verde lima | `hazte-socio.html` |
 
 El desplegable de «Club» se puede hacer solo con CSS (`:hover` y `:focus-within`), sin JavaScript.
-
-`Contacto` y `Aviso legal` se enlazan desde el **pie de página** de todas las páginas.
 
 ---
 
@@ -88,8 +84,6 @@ byte-city-fc/
 ├── noticia.html
 ├── hazte-socio.html
 ├── gracias.html
-├── contacto.html
-├── legal.html
 ├── css/
 │   ├── reset.css
 │   ├── base.css          ← colores, tipografías
